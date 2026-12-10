@@ -1,0 +1,73 @@
+{
+  "name": "default",
+  "notes": "Master preset. The learn-preset skill updates this file after each reviewed video.",
+  "rough_cut": {
+    "whisper_model": "small",
+    "language": null,
+    "max_gap_sec": 0.35,
+    "pad_sec": 0.08,
+    "max_word_sec": 1.2,
+    "fillers": ["um", "umm", "uh", "uhh", "uhm", "ah", "aah", "aa", "er", "erm", "hmm", "hm", "mm", "mmm"],
+    "drop_retakes": true,
+    "retake_match_words": 4,
+    "retake_window_sec": 15
+  },
+  "audio": {
+    "highpass_hz": 80,
+    "denoise_nr": 12,
+    "denoise_nf": -30,
+    "target_lufs": -14,
+    "limiter_db": -6,
+    "use_clearervoice": false
+  },
+  "color": {
+    "look": "autumn",
+    "lut_intensity": 0.8,
+    "saturation": 1.2,
+    "contrast": 1.05,
+    "brightness": 0.0
+  },
+  "graphics": {
+    "captions": true,
+    "words_per_caption": 3,
+    "font": "Arial Black",
+    "font_size_ratio": 0.065,
+    "primary_color": "FFFFFF",
+    "highlight_color": "00E5FF",
+    "outline_px": 6,
+    "position": "lower",
+    "uppercase": true,
+    "pop_animation": true,
+    "effects": {
+      "film_grain": 6,
+      "scanlines": false,
+      "glow": false,
+      "lens_distortion": 0.0,
+      "chromatic_aberration": 0,
+      "vignette": true
+    }
+  },
+  "sfx": {
+    "enabled": true,
+    "pop_every_n_captions": 4,
+    "whoosh_on_cuts": false,
+    "volume_db": -14
+  },
+  "music": {
+    "enabled": true,
+    "file": null,
+    "volume_db": -24,
+    "duck": true,
+    "fade_sec": 2.0
+  },
+  "export": {
+    "height": 2160,
+    "fps": "24000/1001",
+    "encoder": "h264_qsv",
+    "crf": 18,
+    "x264_preset": "medium",
+    "audio_bitrate": "320k",
+    "dest": "F:/video-editor/output",
+    "dest_note": "Downloads is on C: which is nearly full. Change to ~/Downloads once C: has 10+ GB free."
+  }
+}

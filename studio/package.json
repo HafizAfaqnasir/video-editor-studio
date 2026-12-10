@@ -1,0 +1,21 @@
+{
+  "name": "video-editor-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "remotion": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "hf": "hyperframes"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "hyperframes": "^0.10.6",
+    "kinetograph": "^0.3.0",
+    "puppeteer": "^25.19.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548",
+    "three": "0.158.0",
+    "typescript": "^7.0.2"
+  }
+}

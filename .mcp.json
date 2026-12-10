@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender"
+      ],
+      "env": {
+        "DISABLE_TELEMETRY": "true",
+        "UV_CACHE_DIR": "F:\\video-editor\\cache\\uv",
+        "UV_PYTHON_INSTALL_DIR": "F:\\video-editor\\cache\\uv-python"
+      }
+    },
+    "comfyui": {
+      "command": "F:\\video-editor\\.venv\\Scripts\\python.exe",
+      "args": [
+        "F:\\video-editor\\tools\\comfy_mcp_server.py"
+      ],
+      "env": {
+        "COMFY_URL": "http://127.0.0.1:8188",
+        "COMFY_SAVE_DIR": "F:\\video-editor\\work\\comfy"
+      }
+    },
+    "spline": {
+      "type": "http",
+      "url": "https://mcp.spline.design/mcp"
+    },
+    "heygen": {
+      "type": "http",
+      "url": "https://mcp.heygen.com/mcp/v1/"
+    }
+  }
+}
