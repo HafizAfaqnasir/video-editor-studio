@@ -73,3 +73,7 @@ work/lofi_momin/out/unit_43s.mp4
 work/lofi_momin/single/unit.mp4
 work/asma_ul_husna/asma_v2_review.mp4
 work/asma_ul_husna/v2_noaudio.mp4
+
+# --- work/ stays local (only asma_ul_husna was uploaded) ---
+work/*
+!work/asma_ul_husna/
