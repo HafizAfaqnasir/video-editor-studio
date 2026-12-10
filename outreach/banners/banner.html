@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  :root { --w: 1500px; --h: 500px; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: var(--w); height: var(--h); overflow: hidden; }
+  body {
+    background: #0b0b0d;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: #f4f1ec;
+    position: relative;
+  }
+  .glow {
+    position: absolute; right: -10%; top: -60%;
+    width: 70%; height: 220%;
+    background: radial-gradient(closest-side, rgba(214, 31, 38, .55), rgba(214, 31, 38, 0) 70%);
+  }
+  .grain {
+    position: absolute; inset: 0; opacity: .07;
+    background-image: repeating-linear-gradient(0deg, #fff 0 1px, transparent 1px 3px);
+  }
+  .content {
+    position: absolute; top: 0; bottom: 0;
+    left: 30%; right: 4%;
+    display: flex; flex-direction: column; justify-content: center; gap: 2.4vh;
+  }
+  .kicker { font-size: calc(var(--h) * .042); letter-spacing: .32em; text-transform: uppercase; color: #ff4b52; font-weight: 600; }
+  h1 { font-size: calc(var(--h) * .135); line-height: 1.02; font-weight: 800; letter-spacing: -.02em; }
+  h1 em { font-style: normal; color: #ff4b52; }
+  .sub { font-size: calc(var(--h) * .052); color: #cfc9c0; }
+  .row { display: flex; gap: calc(var(--h) * .05); align-items: center; font-size: calc(var(--h) * .044); color: #f4f1ec; }
+  .row span.dot { width: 6px; height: 6px; border-radius: 50%; background: #ff4b52; }
+  .frames { position: absolute; right: 4%; top: 12%; display: flex; gap: 10px; opacity: .9; }
+  .frame { width: calc(var(--h) * .17); height: calc(var(--h) * .3); border: 1.5px solid rgba(244,241,236,.35); border-radius: 6px; position: relative; }
+  .frame::after { content: ""; position: absolute; left: 50%; top: 38%; width: 34%; height: 24%; transform: translate(-50%,-50%); border-radius: 50%; background: rgba(255,75,82,.85); }
+  .frame::before { content: ""; position: absolute; left: 50%; bottom: 14%; width: 62%; height: 26%; transform: translateX(-50%); border-radius: 50% 50% 8px 8px; background: rgba(255,75,82,.45); }
+  .frame b { position: absolute; bottom: -1.6em; left: 0; font-size: calc(var(--h) * .03); font-weight: 500; color: #9d968c; letter-spacing: .1em; }
+</style></head>
+<body>
+  <div class="glow"></div><div class="grain"></div>
+  <div class="frames">
+    <div class="frame"><b>SHOT 01</b></div>
+    <div class="frame"><b>SHOT 07</b></div>
+    <div class="frame"><b>SHOT 25</b></div>
+  </div>
+  <div class="content">
+    <div class="kicker">Hafiz Afaq · AI Filmmaker</div>
+    <h1>AI video ads &amp; UGC<br>for <em>DTC brands.</em></h1>
+    <div class="sub">Same character in every shot. US &amp; UK brands.</div>
+    <div class="row">11 client brands <span class="dot"></span> 17 case studies <span class="dot"></span> hafiz-afaq-portfolio.vercel.app</div>
+  </div>
+</body></html>

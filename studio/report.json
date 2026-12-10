@@ -1,0 +1,85 @@
+{
+  "base": "http://127.0.0.1:8010/",
+  "chrome": "158.0.8127.88 headless",
+  "date": "2026-12-06T21:12:14.277Z",
+  "results": [
+    {
+      "page": "index.html",
+      "view": "desktop",
+      "reduced": false,
+      "http": 200,
+      "title": "Salman Khan — Performance marketing consultant · every dollar traceable to revenue",
+      "docW": 1440,
+      "vw": 1440,
+      "hidden": 0,
+      "h1": true,
+      "imgsNoAlt": 0,
+      "errors": []
+    },
+    {
+      "page": "index.html",
+      "view": "mobile",
+      "reduced": false,
+      "http": 304,
+      "title": "Salman Khan — Performance marketing consultant · every dollar traceable to revenue",
+      "docW": 390,
+      "vw": 390,
+      "hidden": 0,
+      "h1": true,
+      "imgsNoAlt": 0,
+      "errors": []
+    },
+    {
+      "page": "index.html",
+      "view": "mobile",
+      "reduced": true,
+      "http": 304,
+      "title": "Salman Khan — Performance marketing consultant · every dollar traceable to revenue",
+      "docW": 390,
+      "vw": 390,
+      "hidden": 0,
+      "h1": true,
+      "imgsNoAlt": 0,
+      "errors": []
+    },
+    {
+      "page": "services.html",
+      "view": "desktop",
+      "reduced": false,
+      "http": 200,
+      "title": "Services and starting prices — media, measurement, automation · Salman Khan",
+      "docW": 1440,
+      "vw": 1440,
+      "hidden": 0,
+      "h1": true,
+      "imgsNoAlt": 0,
+      "errors": []
+    },
+    {
+      "page": "services.html",
+      "view": "mobile",
+      "reduced": false,
+      "http": 304,
+      "title": "Services and starting prices — media, measurement, automation · Salman Khan",
+      "docW": 390,
+      "vw": 390,
+      "hidden": 0,
+      "h1": true,
+      "imgsNoAlt": 0,
+      "errors": []
+    },
+    {
+      "page": "services.html",
+      "view": "mobile",
+      "reduced": true,
+      "http": 304,
+      "title": "Services and starting prices — media, measurement, automation · Salman Khan",
+      "docW": 390,
+      "vw": 390,
+      "hidden": 0,
+      "h1": true,
+      "imgsNoAlt": 0,
+      "errors": []
+    }
+  ]
+}

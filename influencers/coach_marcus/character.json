@@ -1,0 +1,81 @@
+{
+  "_source": "Salman Khan_AI-Characters-Personas-and-Scripts.pdf (23 Nov 2026), chapter 'Coach Marcus, 48'",
+  "slug": "coach_marcus",
+  "bible": {
+    "name": "Coach Marcus",
+    "handle": "@coachmarcus48",
+    "age": 48,
+    "origin_and_look": "fit, successful American man, healthy tanned skin, athletic medium build, about 6 ft",
+    "face": {
+      "shape": "square jaw, defined cheekbones",
+      "eyes": "deep-set warm brown eyes with fine smile lines",
+      "brows": "thick straight dark brows with a few grey hairs",
+      "nose": "straight strong nose",
+      "lips": "medium lips, slight confident smile",
+      "distinguishing_marks": "light stubble with grey flecks on the chin"
+    },
+    "hair": "short dark hair, neatly cut, clearly grey at the temples",
+    "purple_cow": "visibly grey temples on a very fit 48-year-old body, always wearing the same stainless steel dress watch on the left wrist",
+    "signature_style": "fitted charcoal quarter-zip pullover, stainless steel dress watch",
+    "personality": ["confident", "direct", "encouraging"],
+    "voice": "Male, late 40s, American accent. Deep, calm, confident voice at a steady pace. Sounds like a successful coach: direct and encouraging, never shouting. Short clear sentences with slight pauses for emphasis.",
+    "kokoro_voice": "am_michael",
+    "kokoro_speed": 0.95,
+    "motion": "Stands tall and relaxed, steady eye contact, small confident nods, occasional open-hand gesture or a single raised finger to make a point.",
+    "niche": "health and fitness habits for men 35-55",
+    "bucket": "educational",
+    "audience": "men of about 35 to 55",
+    "backstory": "former trainer who built and sold a fitness business, now shares what keeps him sharp",
+    "hook": "In the best shape of his life at 48",
+    "platforms": ["instagram", "tiktok", "youtube_shorts", "facebook"],
+    "content_pillars": ["gut and heart health", "strength and stamina", "sleep and recovery", "mindset and routine"],
+    "monetization": ["30-day habit workbook (later)", "disclosed affiliate fitness gear"],
+    "cta_style": "one small action, not a sales pitch",
+    "disclosure_line": "AI-generated character",
+    "red_lines": ["no medical diagnosis, treatment or promised results", "always point viewers to their doctor", "no real-person likeness", "English only", "20-35 s per video, 50-70 words"]
+  },
+
+  "settings": {
+    "seed_base": 4848,
+    "portrait_w": 768, "portrait_h": 1344,
+    "sheet_w": 1344, "sheet_h": 768,
+    "fast_portrait_w": 576, "fast_portrait_h": 1024,
+    "steps": 4
+  },
+
+  "prompts": {
+    "master_dna": "Unretouched photorealistic portrait of an original fictional fit, successful 48-year-old American man. Square jaw, defined cheekbones, deep-set warm brown eyes with fine smile lines, thick straight dark brows with a few grey hairs, straight strong nose, light stubble with grey flecks on the chin. Short dark hair, neatly cut, clearly grey at the temples. Wearing a fitted charcoal quarter-zip pullover and a stainless steel dress watch on his left wrist, hand resting naturally at chest height so the watch is visible, no logos. Relaxed confident expression with a slight closed-mouth smile, looking straight into the lens. Real skin texture with visible pores, fine lines around the eyes, slight uneven tone and natural sheen on the forehead, healthy tan, no beauty filter. Neutral light-grey seamless studio background, large soft key light at 45 degrees camera left, gentle fill, subtle rim light, catchlights in both eyes. Eye-level medium close-up, chest up, 85mm lens, f/2.8, sharp focus on the eyes. Vertical 9:16 photograph, true-to-life colour. Avoid plastic skin, airbrushing, perfect symmetry, sunglasses, text, watermark, logos, resemblance to any real person.",
+
+    "heygen_avatar": "Photorealistic portrait of a fit, successful 48-year-old man. Short dark hair with grey at the temples, light stubble, healthy tanned skin with natural texture, confident relaxed expression, slight smile. Wearing a fitted charcoal quarter-zip pullover and a stainless steel dress watch. Standing in a bright high-end home gym with large windows, soft morning light, background softly blurred. Chest-up framing, looking directly at the camera, vertical 9:16 smartphone video style, natural colours, no text, no logos.",
+
+    "angle_sheet": "Using the exact man in image 1 as the only identity reference, create a single wide character reference sheet on a plain light-grey background, four panels in one row, evenly lit with the same soft studio lighting. Panel 1: front view, head and shoulders, neutral expression, looking at camera. Panel 2: 45-degree three-quarter view facing left. Panel 3: 90-degree full side profile facing left, grey temple hair clearly visible. Panel 4: tight close-up of the face, eye level, slight natural smile. Identical face, bone structure, brown eyes, stubble with grey flecks, short dark hair with grey temples in every panel. Same charcoal quarter-zip pullover. Photorealistic, unretouched skin. No text, labels or numbers.",
+
+    "body_sheet": "Using the man in image 1 as the identity reference, create a wide reference sheet on a plain light-grey background with three panels. Panel 1: full body, front view, standing naturally, wearing the fitted charcoal quarter-zip pullover, dark slim chinos and clean white sneakers, stainless steel watch on the left wrist. Panel 2: full body, back view, same outfit and pose. Panel 3: face close-up, front, matching image 1 exactly. Athletic medium build, about six feet tall, consistent proportions. Same lighting across panels. Photorealistic, no text."
+  },
+
+  "scenes": [
+    {"id": "home_gym",      "prompt": "The man in image 1 standing in a bright high-end home gym with large windows, soft morning light, dumbbell rack softly blurred behind him, chest-up framing, looking directly at the camera with a slight confident smile. Wearing the charcoal quarter-zip and stainless steel watch. Keep his face, grey temples, stubble and skin texture exactly as in image 1. Photorealistic smartphone photo, vertical 9:16."},
+    {"id": "pool_terrace",  "prompt": "The man in image 1 standing on a pool terrace at sunrise, warm low sun from the side, calm water behind him, medium shot, relaxed posture, holding a glass of water. Same charcoal quarter-zip and steel watch. Face and grey temples unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "tennis_court",  "prompt": "The man in image 1 on a private outdoor tennis court in late-afternoon light, holding a tennis racket at his side, white polo shirt, steel watch on the left wrist, medium shot, slight smile. Face, hair and stubble unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "kitchen_water", "prompt": "The man in image 1 in a modern kitchen with a glass of water on the marble counter, morning daylight from a window, leaning on the counter, chest-up framing, looking at the camera. Charcoal quarter-zip and steel watch. Face unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "dinner_walk",   "prompt": "The man in image 1 walking on a quiet tree-lined street at dusk, mid-stride, warm street lights coming on, navy jacket over the charcoal quarter-zip, full body, natural candid moment, not looking at the camera. Face unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "lifting",       "prompt": "The man in image 1 in his home gym holding a pair of dumbbells at his sides between sets, fitted grey t-shirt, steel watch, focused calm expression, medium shot, soft window light. Face, grey temples and stubble unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "bedroom_sleep", "prompt": "The man in image 1 sitting on the edge of a neat bed in a calm dark-toned bedroom at night, warm bedside lamp, placing his phone face-down on the nightstand, navy t-shirt, medium shot. Face unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "office_calendar","prompt": "The man in image 1 at a clean wooden desk in a home office, pointing at a paper wall calendar with workout days circled, charcoal quarter-zip and steel watch, afternoon light, medium shot. Face unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "running_shoes", "prompt": "The man in image 1 sitting on his front step tying running shoes in early morning light, grey hoodie, steel watch, medium shot from a low angle, not looking at the camera. Face unchanged from image 1. Photorealistic, vertical 9:16."},
+    {"id": "street_start",  "prompt": "The man in image 1 at the end of a suburban street at sunrise, pointing ahead down the road, light running jacket, steel watch, full body, encouraging expression. Face unchanged from image 1. Photorealistic, vertical 9:16."}
+  ],
+
+  "scripts": [
+    {"n": 1,  "title": "Best shape at 48",        "scene": "home_gym",       "text": "I'm 48 and in the best shape of my life. Not because of a secret. Because of ten minutes. Every morning, before coffee, before my phone, I move for ten minutes. Walk, stretch, push-ups, anything. Most men wait for motivation. I built a business on routine instead. Start tomorrow. Ten minutes."},
+    {"n": 2,  "title": "Gut: one more plant",      "scene": "kitchen_water",  "text": "Everybody wants a gut health hack. Here's mine, and it's boring. One more plant on every plate. Beans with lunch. Berries at breakfast. Greens at dinner. I don't cut anything out. I add. Do that for a month and notice how you feel after meals. Simple beats complicated."},
+    {"n": 3,  "title": "Heart: the walk after dinner", "scene": "dinner_walk", "text": "The best thing I do for my heart costs nothing. After dinner, I walk for fifteen minutes. Every night. No headphones, no pace target. And once a year I get my numbers checked by my doctor, because you can't manage what you never measure. Walk tonight. Book the check-up tomorrow."},
+    {"n": 4,  "title": "Stamina: go slower",       "scene": "tennis_court",   "text": "Want more stamina? Go slower. I mean it. Most of my cardio is at a pace where I could still hold a conversation. Thirty minutes, three times a week. Men in their 40s go all out, burn out and quit. Easy and often beats hard and never."},
+    {"n": 5,  "title": "Strength: twice a week",   "scene": "lifting",        "text": "After 40, muscle is something you keep on purpose. So twice a week, I lift. Squat, push, pull, carry. Four movements, forty minutes. You don't need a fancy program. You need to show up twice a week for the next twenty years. Pick your two days now."},
+    {"n": 6,  "title": "The testosterone question","scene": "home_gym",       "text": "Men my age ask me about testosterone all the time. I'm not a doctor, so here's my honest answer: get tested and talk to yours. What I control is the basics. I sleep seven hours, I lift, I keep my waistline in check and I go easy on alcohol. Start with the basics."},
+    {"n": 7,  "title": "Sleep is training",        "scene": "bedroom_sleep",  "text": "I used to brag about sleeping five hours. I was building a company and wrecking myself. Now my bedtime is as fixed as my meetings. Same time every night, phone outside the bedroom. Everything got better: energy, mood, training. Protect your sleep like it's a deal you can't lose."},
+    {"n": 8,  "title": "What money taught me",     "scene": "office_calendar","text": "I sold my business in my 40s. You know what I learned? Money is useless if you're too tired to enjoy it. Your body is the one asset you can't replace. So I schedule training like I schedule meetings. It goes in the calendar and it doesn't move."},
+    {"n": 9,  "title": "Miss one, never two",      "scene": "running_shoes",  "text": "You'll miss a day. I miss days. Travel, work, bad mood. Here's my rule: miss one day, never two. One missed day is life. Two is a new habit, and it's the wrong one. Get back to it tomorrow. No guilt, no speeches. Just shoes on."},
+    {"n": 10, "title": "Start where you are",      "scene": "street_start",   "text": "Guys tell me, 'Marcus, I'm too out of shape to start.' That's like saying you're too hungry to eat. Start where you are. Walk to the end of the street. Tomorrow, go one house further. You're not too late. You're just early in your comeback."}
+  ]
+}

@@ -1,0 +1,108 @@
+[submodule "repos/ACE-Step-1.5"]
+	path = repos/ACE-Step-1.5
+	url = https://github.com/ACE-Music/ACE-Step-1.5.git
+[submodule "repos/ClaudeAnimationBase"]
+	path = repos/ClaudeAnimationBase
+	url = https://github.com/JohnHeibel/ClaudeAnimationBase.git
+[submodule "repos/MMAudio"]
+	path = repos/MMAudio
+	url = https://github.com/hkchengrex/MMAudio.git
+[submodule "repos/RobustVideoMatting"]
+	path = repos/RobustVideoMatting
+	url = https://github.com/PeterL1n/RobustVideoMatting.git
+[submodule "repos/awesome-opus5-5-videos"]
+	path = repos/awesome-opus5-5-videos
+	url = https://github.com/yihui-dev/awesome-opus5-5-videos.git
+[submodule "repos/claude-animation-styles"]
+	path = repos/claude-animation-styles
+	url = https://github.com/rajshaikh-ai/claude-animation-styles.git
+[submodule "repos/contentskills"]
+	path = repos/contentskills
+	url = https://github.com/blotato/contentskills.git
+[submodule "repos/free-b-roll"]
+	path = repos/free-b-roll
+	url = https://github.com/matt-j-penny/free-b-roll.git
+[submodule "repos/gaze-correction"]
+	path = repos/gaze-correction
+	url = https://github.com/WangWilly/gaze-correction.git
+[submodule "repos/hafiz-afaq-portfolio"]
+	path = repos/hafiz-afaq-portfolio
+	url = https://github.com/HafizAfaqnasir/hafiz-afaq-portfolio.git
+[submodule "repos/lemo-opuscar"]
+	path = repos/lemo-opuscar
+	url = https://github.com/lemomo-ai/lemo-opuscar.git
+[submodule "repos/librosa"]
+	path = repos/librosa
+	url = https://github.com/librosa/librosa.git
+[submodule "repos/mcp-for-blender"]
+	path = repos/mcp-for-blender
+	url = https://github.com/ahujasid/mcp-for-blender.git
+[submodule "repos/motion-graphics"]
+	path = repos/motion-graphics
+	url = https://github.com/matt-j-penny/motion-graphics.git
+[submodule "repos/openscreen"]
+	path = repos/openscreen
+	url = https://github.com/getopenscreen/openscreen.git
+[submodule "repos/opus-video-prompts"]
+	path = repos/opus-video-prompts
+	url = https://github.com/joeseesun/opus-video-prompts.git
+[submodule "repos/pixelfx"]
+	path = repos/pixelfx
+	url = https://github.com/patch-gg/pixelfx.git
+[submodule "repos/react-postprocessing"]
+	path = repos/react-postprocessing
+	url = https://github.com/pmndrs/react-postprocessing.git
+[submodule "repos/react-three-rapier"]
+	path = repos/react-three-rapier
+	url = https://github.com/pmndrs/react-three-rapier.git
+[submodule "repos/rough-cut"]
+	path = repos/rough-cut
+	url = https://github.com/matt-j-penny/rough-cut.git
+[submodule "repos/storyboard"]
+	path = repos/storyboard
+	url = https://github.com/matt-j-penny/storyboard.git
+[submodule "repos/three.js"]
+	path = repos/three.js
+	url = https://github.com/mrdoob/three.js.git
+[submodule "repos/video-shotcraft"]
+	path = repos/video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+[submodule "repos/web-motion/Three.js-Claude-Skill-Package"]
+	path = repos/web-motion/Three.js-Claude-Skill-Package
+	url = https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package.git
+[submodule "repos/web-motion/agent-skills"]
+	path = repos/web-motion/agent-skills
+	url = https://github.com/Emmraan/agent-skills.git
+[submodule "repos/web-motion/awesome-motion-design-agent-skills"]
+	path = repos/web-motion/awesome-motion-design-agent-skills
+	url = https://github.com/frankxai/awesome-motion-design-agent-skills.git
+[submodule "repos/web-motion/brief2motion"]
+	path = repos/web-motion/brief2motion
+	url = https://github.com/qualixar/brief2motion.git
+[submodule "repos/web-motion/claudeskills"]
+	path = repos/web-motion/claudeskills
+	url = https://github.com/zurelc/claudeskills.git
+[submodule "repos/web-motion/gsap-skills"]
+	path = repos/web-motion/gsap-skills
+	url = https://github.com/greensock/gsap-skills.git
+[submodule "repos/web-motion/immersive-3d-web"]
+	path = repos/web-motion/immersive-3d-web
+	url = https://github.com/Flaeren/immersive-3d-web.git
+[submodule "repos/web-motion/motion-design-skill"]
+	path = repos/web-motion/motion-design-skill
+	url = https://github.com/LottieFiles/motion-design-skill.git
+[submodule "repos/web-motion/motionstack"]
+	path = repos/web-motion/motionstack
+	url = https://github.com/discover-dmc/motionstack.git
+[submodule "repos/web-motion/r3f-spline"]
+	path = repos/web-motion/r3f-spline
+	url = https://github.com/splinetool/r3f-spline.git
+[submodule "repos/web-motion/react-spline"]
+	path = repos/web-motion/react-spline
+	url = https://github.com/splinetool/react-spline.git
+[submodule "repos/web-motion/spline-skills"]
+	path = repos/web-motion/spline-skills
+	url = https://github.com/splinetool/spline-skills.git
+[submodule "repos/web-motion/webgl-animation-skills"]
+	path = repos/web-motion/webgl-animation-skills
+	url = https://github.com/iart-ai/webgl-animation-skills.git

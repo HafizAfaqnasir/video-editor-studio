@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Previs</title>
+<style>
+body{margin:0;background:#1b1d21;color:#eee;font:14px system-ui,sans-serif;overflow:hidden}
+#view{display:block;width:100vw;height:100vh}
+#bar{position:fixed;left:12px;top:12px;display:flex;gap:8px;align-items:center;background:#000a;padding:8px;border-radius:6px}
+#msg{position:fixed;left:12px;bottom:12px;white-space:pre;background:#000a;padding:8px;border-radius:6px;font-family:monospace}
+button,select,input{font:inherit;padding:4px 8px}input{width:60px}
+</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+</head><body><canvas id="view"></canvas>
+<div id="bar"><select id="cams"></select><label>Lens mm <input id="lens" type="number" min="8" max="300" value="35"></label><button id="copy">Copy camera JSON</button></div>
+<div id="msg"></div>
+<script type="module" src="/previs/previs.js"></script></body></html>

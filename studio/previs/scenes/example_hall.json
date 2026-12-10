@@ -1,0 +1,24 @@
+{
+  "name": "Example pillar hall",
+  "ground": [16, 12],
+  "objects": [
+    { "id": "back_wall", "shape": "box", "size": [16, 4, 0.3], "pos": [0, 0, -5.8], "color": "#8d8577" },
+    { "id": "pillar_1", "shape": "cylinder", "size": [0.4, 4], "pos": [-5, 0, -3] },
+    { "id": "pillar_2", "shape": "cylinder", "size": [0.4, 4], "pos": [5, 0, -3] },
+    { "id": "pillar_3", "shape": "cylinder", "size": [0.4, 4], "pos": [-5, 0, 2] },
+    { "id": "pillar_4", "shape": "cylinder", "size": [0.4, 4], "pos": [5, 0, 2] },
+    { "id": "table", "shape": "box", "size": [2, 0.8, 1], "pos": [0, 0, -1], "color": "#6b4a2f" },
+    { "id": "lamp", "shape": "sphere", "size": [0.2], "pos": [0.6, 0.8, -1], "color": "#d23b2f" }
+  ],
+  "characters": [
+    { "id": "A", "pos": [-2, -1], "facing": 90, "height": 1.75, "color": "#e67e22" },
+    { "id": "B", "pos": [2, -1], "facing": 270, "height": 1.65, "color": "#2e86de" }
+  ],
+  "cameras": [
+    { "id": "map", "type": "overhead" },
+    { "id": "wide", "lens": 24, "pos": [0, 1.7, 5.5], "lookAt": "table" },
+    { "id": "pov_A", "type": "pov", "character": "A", "lens": 35, "lookAt": "B" },
+    { "id": "ots_B", "lens": 50, "pos": [3.4, 1.75, -0.3], "lookAt": "A" },
+    { "id": "low_A", "lens": 35, "pos": [-0.2, 0.4, 1.2], "lookAt": "A" }
+  ]
+}

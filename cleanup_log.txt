@@ -1,0 +1,32 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261129204859
+Username: DESKTOP-MM01C24\USER
+RunAs User: DESKTOP-MM01C24\USER
+Configuration Name: 
+Machine: DESKTOP-MM01C24 (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File F:\video-editor\CLEANUP_run_as_admin.ps1
+Process ID: 16900
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Running as Administrator: True
+1) Stopping Luminati / Bright Data proxyware...
+   service deleted
+   PixelSee folder gone: True
+2) Removing fake 'Windows Service Task'...
+   task gone: True
+3) Removing McAfee WebAdvisor (its uninstaller is missing)...
+   McAfee folder gone: True
+4) Windows Defender full scan (takes a while, you can keep working)...
+CLEANUP STEPS DONE - full scan starting
+**********************
+Windows PowerShell transcript end
+End time: 20261129204911
+**********************

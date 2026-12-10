@@ -1,55 +1,26 @@
-﻿# Public repo: setup only. Heavy, private, client and non-open-license things stay local.
+﻿# Public repo: everything except secrets, rebuildable heavy runtimes,
+# non-open-license skills, other people's downloaded videos, and files over GitHub's 100 MB limit.
 
-# --- heavy / generated ---
+# --- secrets ---
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# --- rebuildable runtimes / caches (setup.ps1 recreates them) ---
 .venv/
-cache/
-work/
-output/
-input/
-repos/
-node_modules/
-out/
+**/.venv/
+**/node_modules/
 __pycache__/
 *.pyc
-assets/music/
-assets/voice-models/
-assets/logos/
+cache/
 tools/demucs-venv/
 tools/node22/
 tools/opencode/
 tools/vercel-cli/
-skill-uploads/
-*.mp4
-*.mov
-*.mkv
-*.zip
 
-# --- secrets / logs ---
-.env
-.env.*
-!.env.example
-cleanup_log.txt
-scan_result.txt
-
-# --- client / personal work ---
-outreach/
-web/
-influencers/
-tools/trd_sound.py
-tools/vertex_sound.py
-tools/vertex_sound2.py
-studio/jobs/
-studio/shots/
-studio/previs/
-studio/public/
-studio/src/vertex/
-studio/report.json
-studio/measure-trd.mjs
-studio/og.mjs
-studio/qa-*.mjs
-studio/render-parts.mjs
-studio/shoot-trd*.mjs
-studio/vertex_*.mjs
+# --- cloned repos are added as git submodules (links), not copied ---
+repos/*/.venv/
 
 # --- skills that are course / paid / no open license (kept local only) ---
 .claude/skills/video-editing-skill/
@@ -74,7 +45,6 @@ studio/vertex_*.mjs
 .claude/skills/watch/
 .claude/skills/pinokio/
 .claude/skills/gepeto/
-.claude/skills/linkedin-carousel/
 .claude/skills/mp-b-roll/
 .claude/skills/mp-motion-graphics/
 .claude/skills/mp-rough-cut/
@@ -82,7 +52,24 @@ studio/vertex_*.mjs
 .claude/skills/lemo-opuscar/
 .claude/skills/opus-video-prompts/
 .claude/skills/kinetograph*/
-.claude/settings.local.json
-studio/reel-studio/public/afaq/
-studio/reel-studio/src/afaq/
-studio/reel-studio/src/asma/
+skill-uploads/pinokio.zip
+skill-uploads/gepeto.zip
+
+# --- other people's downloaded videos / references (their copyright) ---
+input/reference/
+input/ref_fable.mp4
+work/ref_fable*/
+work/gta6_clips/
+work/style_*/
+work/vertex_ref*/
+
+# --- files over 100 MB (GitHub hard limit), filled in below ---
+output/LoFi_Fox_Cafe_RainyNight_16x9_SingleFrame.mp4
+output/LoFi_Fox_Cafe_RainyNight_9x16_5min_MASTER.mp4
+output/LoFi_Fox_Cafe_RainyNight_9x16_5min.mp4
+output/VertexVision_Complete_Pack.zip
+assets/voice-models/kokoro-v1.0/model.onnx
+work/lofi_momin/out/unit_43s.mp4
+work/lofi_momin/single/unit.mp4
+work/asma_ul_husna/asma_v2_review.mp4
+work/asma_ul_husna/v2_noaudio.mp4

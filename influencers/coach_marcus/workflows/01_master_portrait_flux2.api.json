@@ -1,0 +1,136 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "flux-2-klein-4b-fp8.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen_3_4b_fp8_mixed.safetensors",
+   "type": "flux2",
+   "device": "default"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "flux2-vae.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Unretouched photorealistic portrait of an original fictional fit, successful 48-year-old American man. Square jaw, defined cheekbones, deep-set warm brown eyes with fine smile lines, thick straight dark brows with a few grey hairs, straight strong nose, light stubble with grey flecks on the chin. Short dark hair, neatly cut, clearly grey at the temples. Wearing a fitted charcoal quarter-zip pullover and a stainless steel dress watch on his left wrist, hand resting naturally at chest height so the watch is visible, no logos. Relaxed confident expression with a slight closed-mouth smile, looking straight into the lens. Real skin texture with visible pores, fine lines around the eyes, slight uneven tone and natural sheen on the forehead, healthy tan, no beauty filter. Neutral light-grey seamless studio background, large soft key light at 45 degrees camera left, gentle fill, subtle rim light, catchlights in both eyes. Eye-level medium close-up, chest up, 85mm lens, f/2.8, sharp focus on the eyes. Vertical 9:16 photograph, true-to-life colour. Avoid plastic skin, airbrushing, perfect symmetry, sunglasses, text, watermark, logos, resemblance to any real person.",
+   "clip": [
+    "2",
+    0
+   ]
+  }
+ },
+ "5": {
+  "class_type": "ConditioningZeroOut",
+  "inputs": {
+   "conditioning": [
+    "4",
+    0
+   ]
+  }
+ },
+ "6": {
+  "class_type": "EmptyFlux2LatentImage",
+  "inputs": {
+   "width": 768,
+   "height": 1344,
+   "batch_size": 1
+  }
+ },
+ "7": {
+  "class_type": "Flux2Scheduler",
+  "inputs": {
+   "steps": 4,
+   "width": 768,
+   "height": 1344
+  }
+ },
+ "9": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler"
+  }
+ },
+ "10": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 4848
+  }
+ },
+ "8": {
+  "class_type": "CFGGuider",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "cfg": 1.0
+  }
+ },
+ "11": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "10",
+    0
+   ],
+   "guider": [
+    "8",
+    0
+   ],
+   "sampler": [
+    "9",
+    0
+   ],
+   "sigmas": [
+    "7",
+    0
+   ],
+   "latent_image": [
+    "6",
+    0
+   ]
+  }
+ },
+ "12": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "11",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  }
+ },
+ "13": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "12",
+    0
+   ],
+   "filename_prefix": "coach_marcus/master_flux2_klein"
+  }
+ }
+}
