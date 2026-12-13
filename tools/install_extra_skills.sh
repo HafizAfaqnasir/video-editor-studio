@@ -34,6 +34,9 @@ vercel-labs/agent-browser|skills/*/
 zhouxiaoka/autoclip|skills/*/
 backnotprop/plannotator|apps/skills/*/ apps/skills/extra/*/
 HKUDS/CLI-Anything|cli-hub-meta-skill/
+every-app/open-seo|plugins/*/skills/*/
+zubair-trabzada/geo-seo-claude|skills/*/
+zurelc/claudeskills|.factory/skills/*/
 '
 
 copy_skill() {  # $1 = a dir that should contain SKILL.md
