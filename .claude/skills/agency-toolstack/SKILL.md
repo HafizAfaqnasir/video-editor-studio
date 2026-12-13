@@ -63,3 +63,14 @@ Already wired into this project (ready to use): **Firecrawl** (`firecrawl` CLI +
    just call it — no deploy needed.
 
 Verify repo URLs and install steps before quoting a client; names and owners change.
+
+## More agent tools (Greg Isenberg's 5)
+| Tool | Repo | What it does | How |
+|---|---|---|---|
+| Comp AI CRM | github.com/trycompai/crm | AI-native CRM — agent researches/enriches leads, auto follow-ups | Docker, self-host |
+| phone-harness | github.com/phone-harness/phone-harness | Let an agent drive a real iPhone (Mac Mirroring) / Android (ADB) | needs a Mac + device |
+| SkillSpector | github.com/NVIDIA/SkillSpector | Security scanner for agent skills/plugins/MCP (prompt injection, exfil) | `skillspector scan <dir>` before trusting a new skill |
+| no-ai-slop | github.com/petergyang/no-ai-slop | Strip AI tells from writing | installed as skill `no-ai-slop` |
+| video-use | github.com/browser-use/video-use | Turn Claude into a video editor (cut fillers, captions, grade) | installed as skill `video-use` |
+
+Tip: run SkillSpector on any new skill repo before adding it.

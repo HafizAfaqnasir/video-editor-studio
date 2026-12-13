@@ -34,6 +34,8 @@ vercel-labs/agent-browser|skills/*/
 zhouxiaoka/autoclip|skills/*/
 backnotprop/plannotator|apps/skills/*/ apps/skills/extra/*/
 HKUDS/CLI-Anything|cli-hub-meta-skill/
+petergyang/no-ai-slop|skills/*/
+browser-use/video-use|. skills/*/
 every-app/open-seo|plugins/*/skills/*/
 zubair-trabzada/geo-seo-claude|skills/*/
 zurelc/claudeskills|.factory/skills/*/
