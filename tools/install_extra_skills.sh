@@ -59,6 +59,14 @@ hd="$FB/humanizer"
   https://github.com/blader/humanizer "$hd" || echo "clone humanizer failed"
 [ -e "$SK/humanizer" ] || { cp -r "$hd" "$SK/humanizer"; rm -rf "$SK/humanizer/.git"; }
 
+# matt-j-penny video skills (no licence file, so fetched from source, not vendored): one skill per repo
+for r in rough-cut storyboard motion-graphics free-b-roll; do
+  n="mp-${r/free-/}"; [ -e "$SK/$n" ] && continue
+  d="$FB/matt-j-penny_$r"
+  [ -d "$d/.git" ] || git clone -q --depth 1 "https://github.com/matt-j-penny/$r" "$d" || { echo "clone $r failed"; continue; }
+  cp -r "$d" "$SK/$n" && rm -rf "$SK/$n/.git" && sed -i "0,/^name: .*/s//name: $n/" "$SK/$n/SKILL.md" && echo "  + $n"
+done
+
 # gstack installs itself with its own setup (links 11 skills)
 if [ ! -e "$SK/gstack" ]; then
   GIT_LFS_SKIP_SMUDGE=1 git clone -q --single-branch --depth 1 \
