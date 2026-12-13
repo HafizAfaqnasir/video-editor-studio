@@ -49,3 +49,12 @@ Skills if you want them on a Claude account too. They already work inside this f
 - Kinetograph (Kinetic Typography skill) needs a GPU with good Vulkan or DX12 support. It did not run on an
   Intel UHD 620 laptop (details in CLAUDE.md). Try `npx kinetograph doctor` on the new machine; if it fails, use Remotion / HyperFrames.
 - Vox-collage skill: only its SKILL.md was shared (no engine).
+
+## Eye-contact correction and extra catalog skills (added by Claude)
+- `tools/gaze_correct.py` — offline eye-contact (gaze) correction for a video file.
+  Run with a TensorFlow venv: `python tools/gaze_correct.py in.mp4 out.mp4`.
+  Weights (WangWilly/gaze-correction-cam v0.1.1) land in `repos/gaze-correction-cam/`.
+- `tools/install_extra_skills.sh` — clones 23 public skill repos and copies their
+  skills into `~/.claude/skills` (skipping names already present), then installs
+  gstack, the chrome-devtools MCP server and the agent-browser CLI. Run in Git Bash
+  on Windows, or bash on Linux/Mac: `bash tools/install_extra_skills.sh`.
