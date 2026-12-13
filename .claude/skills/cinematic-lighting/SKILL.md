@@ -1,6 +1,6 @@
 ---
-name: cinematic-lighting
-description: Cinematic lighting decision engine that reasons like a cinematographer + gaffer, designs motivated and physically plausible lighting, and translates it into AI-video prompts (Veo, Google Flow, Kling, Runway, Sora, Higgsfield, Midjourney/Nano Banana stills). Use this skill whenever the user asks to light a scene, design or critique lighting, write or fix a "cinematic" image/video prompt, match a reference look, plan lighting continuity across shots, or asks why a generated image looks flat, fake, "like a render", or inconsistent — even if they never say the word "lighting". Also use for day/night/window/golden-hour/neon/rain/fog/product/portrait/commercial scenes, color-temperature questions, key/fill/contrast questions, and shot-list lighting plans.
+name: "cinematic-lighting"
+description: "Cinematic lighting engine: designs motivated, physically plausible lighting and turns it into AI image/video prompts (Veo, Flow, Kling, Runway, Sora, Higgsfield). Use to light, critique or fix any scene or prompt."
 ---
 
 # Cinematic Lighting Intelligence

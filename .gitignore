@@ -30,10 +30,6 @@ repos/*/.venv/
 .claude/skills/vox-collage-explainer/
 .claude/skills/flow-shorts-film-director/
 .claude/skills/world-class-creative-web/
-.claude/skills/ai-influencer-production-pipeline/
-.claude/skills/unified-marketing-intelligence/
-.claude/skills/gta-clipper-skill/
-.claude/skills/watch/
 .claude/skills/pinokio/
 .claude/skills/gepeto/
 skill-uploads/pinokio.zip

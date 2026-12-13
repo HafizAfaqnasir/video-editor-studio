@@ -1,6 +1,6 @@
 ---
 name: "ai-cinematic-prompt-director"
-description: Turns any project idea into expert AI image, video, UGC, avatar, product or ad prompts using cinematography, light logic, realism and character-consistency rules. Use for any AI visual prompt request.
+description: "Turns any project idea into expert AI image, video, UGC, avatar, product or ad prompts using cinematography, light logic, realism and character-consistency rules. Use for any AI visual prompt request."
 ---
 
 # AI Cinematic Prompt Director
