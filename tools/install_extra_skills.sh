@@ -5,7 +5,7 @@
 # Run by the environment setup script. Idempotent: skips names already present.
 # SK = skills dir, FB = where the source repos are cloned.
 set -u
-SK="${SK:-$HOME/.claude/skills}"
+SK="${SK:-$PWD/.claude/skills}"
 FB="${FB:-$PWD/repos/fb}"
 NODE_REG="--registry=https://registry.npmjs.org/"
 export NODE_USE_ENV_PROXY=1 npm_config_registry=https://registry.npmjs.org/
@@ -78,7 +78,7 @@ done
 if [ ! -e "$SK/gstack" ]; then
   GIT_LFS_SKIP_SMUDGE=1 git clone -q --single-branch --depth 1 \
     https://github.com/garrytan/gstack "$SK/gstack" \
-    && ( cd "$SK/gstack" && PATH="$HOME/.bun/bin:$PATH" ./setup --no-browser --yes -q ) \
+    && ( cd "$SK/gstack" && PATH="$HOME/.bun/bin:$PATH" ./setup --no-browser --yes -q --host claude ) \
     || echo "gstack failed"
 fi
 
