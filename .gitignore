@@ -61,3 +61,6 @@ work/asma_ul_husna/v2_noaudio.mp4
 # --- work/ stays local (only asma_ul_husna was uploaded) ---
 work/*
 !work/asma_ul_husna/
+
+# Clones of the owner's other GitHub repos (some private) - local only, never pushed
+/my-github/

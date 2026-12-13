@@ -31,5 +31,8 @@ uv pip install --python .venv/bin/python whisperx faster-whisper yt-dlp pillow \
 (cd studio && npm install --no-fund --no-audit)
 (cd studio/reel-studio && npm install --no-fund --no-audit)
 
+# Owner's public GitHub repos into my-github/ (git-ignored)
+bash tools/sync_my_github.sh || echo "my-github sync had failures"
+
 .venv/bin/python -c "import whisperx, PIL; print('ok  whisperx + pillow')"
 echo "Setup done."
