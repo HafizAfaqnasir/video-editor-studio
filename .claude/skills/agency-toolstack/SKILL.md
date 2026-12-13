@@ -74,3 +74,10 @@ Verify repo URLs and install steps before quoting a client; names and owners cha
 | video-use | github.com/browser-use/video-use | Turn Claude into a video editor (cut fillers, captions, grade) | installed as skill `video-use` |
 
 Tip: run SkillSpector on any new skill repo before adding it.
+
+## Greg Isenberg "8 repos" — status
+Already installed as skills: Free Tools (`free-tools`), Impeccable (`impeccable`),
+Grill Me (`grill-me`). Apps (deploy per client): Agent Reach, Voice Studio,
+Open Rig (github.com/EliasOenal/OpenRig — multi-agent code+QA), PPT Master
+(use the `pptx` / `pptx-from-layouts` skills here instead). Bragg (launch-video
+skill): repo not reliably found — ask the creator for the exact URL.

@@ -34,6 +34,8 @@ vercel-labs/agent-browser|skills/*/
 zhouxiaoka/autoclip|skills/*/
 backnotprop/plannotator|apps/skills/*/ apps/skills/extra/*/
 HKUDS/CLI-Anything|cli-hub-meta-skill/
+RobMitt/grill-me-skill|. 
+tristan-mcinnis/pptx-from-layouts-skill|.claude/skills/*/
 petergyang/no-ai-slop|skills/*/
 browser-use/video-use|. skills/*/
 every-app/open-seo|plugins/*/skills/*/
