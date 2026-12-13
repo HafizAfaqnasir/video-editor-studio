@@ -150,6 +150,13 @@ Website design/animation skills (38). Source zip kept in `cache/skill_downloads/
 - Free voice: Kokoro-82M v1.0 (Apache-2.0), `tools/kokoro_tts.py`, run with `repos\contentskills\.tools\venv-voice\Scripts\python.exe` (kokoro-onnx 0.6.1 already there; nothing installed in `.venv`).
   Model + 28 English voices in `assets/voice-models/kokoro-v1.0` (from HF onnx-community, since GitHub stalls). Character voice = `bible.kokoro_voice` / `kokoro_speed`; wavs go to `work/influencer_<slug>/voice/`. No lip-sync locally.
 
+## Cloud session (claude.ai/code, Linux) - added 2026-12-13
+The machine facts above are for the Windows laptop. In a cloud session the project is at `/home/user/video-editor-studio`:
+- Setup: `bash setup.sh` (Linux twin of `setup.ps1`): shallow submodules in `repos/`, `.venv` (WhisperX 3.3.1, torch/torchaudio 2.8 pinned, numpy 1.26.4), `studio/` + `studio/reel-studio` npm.
+- Run scripts with `.venv/bin/python tools/<script>.py`. FFmpeg is `/usr/bin/ffmpeg` (6.1). 4 CPU, 16 GB RAM, no GPU.
+- Chrome for Remotion: `--browser-executable=$(ls /opt/pw-browsers/chromium-*/chrome-linux*/chrome | head -1)` (tested: `npx remotion still src/index.ts TextCard`).
+- Whisper models need `huggingface.co` in the environment's allowed hosts. Not available in the cloud: ComfyUI, Blender, Pinokio, the Windows `F:\` paths in `.mcp.json`.
+
 ## Rules
 - Always stop at the human review step unless the user says to skip it.
 - Only use music/SFX the user has rights to (royalty-free / YouTube Audio Library / own files).
