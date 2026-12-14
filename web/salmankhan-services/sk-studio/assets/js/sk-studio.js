@@ -93,7 +93,7 @@
   }
 
   var h1 = document.querySelector('.hero h1');
-  if (h1) {
+  if (h1 && !h1.dataset.sksSplit) { // normally already split by the inline footer script
     var words = split(h1);
     h1.style.setProperty('--words', words);
     requestAnimationFrame(function () { requestAnimationFrame(function () { h1.classList.add('sks-in'); }); });

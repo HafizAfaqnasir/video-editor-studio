@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SK Studio — Motion, SEO & Brief Form
  * Description: Motion layer ("noise → signal" hero, headline reveals, magnetic CTAs, view transitions), SEO hardening (ProfessionalService schema, WebP hero, author/user cleanup) and a real backend for the brief form. Works on top of the salman-khan theme; deactivate to roll everything back.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Salman Khan
  * Requires at least: 6.4
  * Requires PHP: 7.4
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SKS_VER', '1.0.0' );
+define( 'SKS_VER', '1.0.1' );
 define( 'SKS_URL', plugin_dir_url( __FILE__ ) );
 define( 'SKS_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -42,6 +42,13 @@ add_action( 'wp_enqueue_scripts', function () {
 add_action( 'wp_head', function () {
 	echo "<script>(function(d){if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.classList.add('sks-pre')})(document.documentElement)</script>\n";
 }, 0 );
+
+/* Start the headline reveal as soon as the HTML is parsed (before the deferred/footer scripts), for a fast LCP. */
+add_action( 'wp_footer', function () {
+	?>
+<script>(function(d){var r=d.documentElement,h=d.querySelector('.hero h1');if(!h||!r.classList.contains('sks-pre'))return;var n=0;h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());(function w(e){[].slice.call(e.childNodes).forEach(function(c){if(c.nodeType===3){var f=d.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(d.createTextNode(p));return}var o=d.createElement('span'),i=d.createElement('span');o.className='sks-wd';o.setAttribute('aria-hidden','true');i.textContent=p;i.style.setProperty('--w',n++);o.appendChild(i);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='BR')w(c)})})(h);h.dataset.sksSplit='1';h.classList.add('sks-split');h.style.setProperty('--words',n);r.classList.add('sks-ready');requestAnimationFrame(function(){requestAnimationFrame(function(){h.classList.add('sks-in')})})})(document)</script>
+	<?php
+}, 1 );
 
 /* Preload the hero portrait (LCP) on the front page. */
 add_action( 'wp_head', function () {
