@@ -106,3 +106,6 @@
 [submodule "repos/web-motion/webgl-animation-skills"]
 	path = repos/web-motion/webgl-animation-skills
 	url = https://github.com/iart-ai/webgl-animation-skills.git
+[submodule "repos/youtube-channel-manager"]
+	path = repos/youtube-channel-manager
+	url = https://github.com/meibraransari/youtube-channel-manager.git
