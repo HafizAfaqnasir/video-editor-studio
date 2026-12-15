@@ -155,3 +155,13 @@ Website design/animation skills (38). Source zip kept in `cache/skill_downloads/
 - Only use music/SFX the user has rights to (royalty-free / YouTube Audio Library / own files).
 - After the user gives feedback, change the preset (via `learn-preset`) rather than hard-coding fixes in scripts.
 - Reply to the user in Roman Urdu if they write in Roman Urdu.
+
+## Presentation / pitch-deck skills (added 2026-12-15, submodules in `repos/presentation/`)
+| Repo | Skill | Use it for |
+|---|---|---|
+| janith-official/claude-skill-animated-presentation (MIT) | `animated-presentation` | Single-file HTML keynote: evolving diagram, count-ups, speaker notes |
+| thedesignproject/agent-skills (MIT) | `presentation` | Single-file HTML pitch deck with animations, bullet reveal, parallax |
+| glebis/claude-skills (MIT) | `present` | HTML deck with ElevenLabs voiceover (needs a key) |
+| slidevjs/slidev (MIT) | `slidev` | Markdown/Vue web slides |
+| TriasJ/claude-custom-skills | none | Cloned only: no license file, so `create-revealjs-presentations` is not installed |
+- PowerPoint (.pptx) with animation: `pptx` skill + pptxgenjs, then Morph transitions / entrance animations in the slide XML. Work folder `work/skyia-deck/` (pptxgenjs + sharp installed there).
