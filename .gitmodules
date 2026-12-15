@@ -106,3 +106,18 @@
 [submodule "repos/web-motion/webgl-animation-skills"]
 	path = repos/web-motion/webgl-animation-skills
 	url = https://github.com/iart-ai/webgl-animation-skills.git
+[submodule "repos/presentation/janith-official_claude-skill-animated-presentation"]
+	path = repos/presentation/janith-official_claude-skill-animated-presentation
+	url = https://github.com/janith-official/claude-skill-animated-presentation
+[submodule "repos/presentation/thedesignproject_agent-skills"]
+	path = repos/presentation/thedesignproject_agent-skills
+	url = https://github.com/thedesignproject/agent-skills
+[submodule "repos/presentation/glebis_claude-skills"]
+	path = repos/presentation/glebis_claude-skills
+	url = https://github.com/glebis/claude-skills
+[submodule "repos/presentation/slidevjs_slidev"]
+	path = repos/presentation/slidevjs_slidev
+	url = https://github.com/slidevjs/slidev
+[submodule "repos/presentation/TriasJ_claude-custom-skills"]
+	path = repos/presentation/TriasJ_claude-custom-skills
+	url = https://github.com/TriasJ/claude-custom-skills
