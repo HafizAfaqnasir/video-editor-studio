@@ -69,7 +69,7 @@ Load this pack for publishers, newsletters, podcasts, YouTube channels, and crea
 | A reader referral program with milestone rewards | **referrals** |
 | Cross-promotion swaps with creators of similar size | **co-marketing** |
 | A lead magnet that grows the list | **lead-magnets** |
-| A consistent title and thumbnail formula per channel | **social**, **video** |
+| A consistent title and thumbnail formula per channel | **social**, **mkt-video** |
 | A sponsor page with a clear rate card and audience profile | **sales-enablement**, **copywriting** |
 | Guest appearances on shows with the target audience | **public-relations** |
 | A welcome sequence that sets expectations and earns replies | **emails** |

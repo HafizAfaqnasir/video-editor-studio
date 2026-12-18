@@ -1,0 +1,120 @@
+# Orakser website on IONOS. Made by build_package.py.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# The site is static: no PHP may run here
+<FilesMatch "\.(php\d?|phtml|phar|py|exe|suspected)$">
+Order allow,deny
+Deny from all
+</FilesMatch>
+
+RewriteEngine On
+# https + www in one step
+RewriteCond %{HTTP_HOST} ^(www\.)?orakser\.com$ [NC]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^orakser\.com$ [NC]
+RewriteRule ^(.*)$ https://www.orakser.com/$1 [R=301,L,NE]
+# /about -> /about.html (short links that worked on Vercel)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+[^/])$ /$1.html [R=301,L]
+
+<IfModule mod_headers.c>
+<FilesMatch "\.(jpe?g|png|svg|webp|ico)$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+<FilesMatch "\.(css|js|html)$">
+Header set Cache-Control "public, max-age=0, must-revalidate"
+</FilesMatch>
+</IfModule>
+
+# Old site pages -> matching new pages
+RedirectMatch 301 ^/about\-orakser\-law\-practice(\.html)?$ https://www.orakser.com/about.html
+RedirectMatch 301 ^/advantages\-of\-registering\-your\-copyright(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/brand\-protection(\.html)?$ https://www.orakser.com/services/brand-protection.html
+RedirectMatch 301 ^/brand\-protection\-registration(\.html)?$ https://www.orakser.com/services/brand-protection.html
+RedirectMatch 301 ^/company\-registration\-pakistan(\.html)?$ https://www.orakser.com/services/company-registration.html
+RedirectMatch 301 ^/contact\-orakser(\.html)?$ https://www.orakser.com/contact.html
+RedirectMatch 301 ^/contact\-us\-trademark\-registration(\.html)?$ https://www.orakser.com/contact.html
+RedirectMatch 301 ^/contact\-us\-trademark\-registration\-bkup\-11\-23\-2019(\.html)?$ https://www.orakser.com/contact.html
+RedirectMatch 301 ^/copyright\-law\-explained(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/copyright\-legal\-services\-pakistan(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/copyright\-registration\-pakistan(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/copyright\-registration\-pakistan\-old(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/corporate\-legal\-advisory\-pakistan(\.html)?$ https://www.orakser.com/services/company-registration.html
+RedirectMatch 301 ^/definition\-of\-licensing(\.html)?$ https://www.orakser.com/services/licensing.html
+RedirectMatch 301 ^/definition\-of\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/designs\-registration\-pakistan(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/domain\-name\-registration(\.html)?$ https://www.orakser.com/services/domain-registration.html
+RedirectMatch 301 ^/drug\-registration(\.html)?$ https://www.orakser.com/services/drug-registration.html
+RedirectMatch 301 ^/error(\.html)?$ https://www.orakser.com/
+RedirectMatch 301 ^/error_message(\.html)?$ https://www.orakser.com/
+RedirectMatch 301 ^/examination\-process\-of\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/examples\-of\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/feedback(\.html)?$ https://www.orakser.com/contact.html
+RedirectMatch 301 ^/footer(\.html)?$ https://www.orakser.com/
+RedirectMatch 301 ^/franchising(\.html)?$ https://www.orakser.com/services/franchising.html
+RedirectMatch 301 ^/franchising\-definition(\.html)?$ https://www.orakser.com/services/franchising.html
+RedirectMatch 301 ^/header(\.html)?$ https://www.orakser.com/
+RedirectMatch 301 ^/importance\-of\-branding(\.html)?$ https://www.orakser.com/services/brand-protection.html
+RedirectMatch 301 ^/importance\-of\-copyright(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/importance\-of\-domain\-name(\.html)?$ https://www.orakser.com/services/domain-registration.html
+RedirectMatch 301 ^/importance\-of\-franchising(\.html)?$ https://www.orakser.com/services/franchising.html
+RedirectMatch 301 ^/importance\-of\-license\-market(\.html)?$ https://www.orakser.com/services/licensing.html
+RedirectMatch 301 ^/importance\-of\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/importance\-of\-registration\-of\-design(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/industrial\-design\-legal\-services(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/insights(\.html)?$ https://www.orakser.com/blog.html
+RedirectMatch 301 ^/ipo\-pakistan(\.html)?$ https://www.orakser.com/about.html
+RedirectMatch 301 ^/legal\-services\-pakistan(\.html)?$ https://www.orakser.com/services/
+RedirectMatch 301 ^/licensing\-pakistan(\.html)?$ https://www.orakser.com/services/licensing.html
+RedirectMatch 301 ^/meaning\-of\-brand(\.html)?$ https://www.orakser.com/services/brand-protection.html
+RedirectMatch 301 ^/meaning\-of\-design(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/ntn\-registration(\.html)?$ https://www.orakser.com/services/ntn-registration.html
+RedirectMatch 301 ^/patent\-law\-explained(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/patent\-legal\-services\-pakistan(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/patent\-pakistan(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/procedure\-of\-filing\-a\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/purpose\-of\-branding(\.html)?$ https://www.orakser.com/services/brand-protection.html
+RedirectMatch 301 ^/purpose\-of\-domain\-name(\.html)?$ https://www.orakser.com/services/domain-registration.html
+RedirectMatch 301 ^/purpose\-of\-licensing(\.html)?$ https://www.orakser.com/services/licensing.html
+RedirectMatch 301 ^/registration\-of\-designs(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/renewal\-of\-trademark(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/requirements\-of\-company\-registration(\.html)?$ https://www.orakser.com/services/company-registration.html
+RedirectMatch 301 ^/requirements\-of\-trade\-mark(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/search\-for\-published\-trademarks(\.html)?$ https://www.orakser.com/services/trademark-search.html
+RedirectMatch 301 ^/thanku(\.html)?$ https://www.orakser.com/
+RedirectMatch 301 ^/the\-main\-purpose\-of\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/tm_apply(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trade\-mark\-registration\-process(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trademark\-application(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trademark\-classification\-search(\.html)?$ https://www.orakser.com/services/trademark-search.html
+RedirectMatch 301 ^/trademark\-examination\-process(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trademark\-law\-explained(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trademark\-legal\-services\-pakistan(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trademark\-monitoring\-counsel(\.html)?$ https://www.orakser.com/services/trademark-watch.html
+RedirectMatch 301 ^/trademark\-registration\-pakistan(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/trademark\-watch\-services(\.html)?$ https://www.orakser.com/services/trademark-watch.html
+RedirectMatch 301 ^/trademark_Registration_p(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/types\-of\-companies(\.html)?$ https://www.orakser.com/services/company-registration.html
+RedirectMatch 301 ^/types\-of\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/utility\-model(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/website\-sitemap(\.html)?$ https://www.orakser.com/services/
+RedirectMatch 301 ^/what\-can\-be\-copyrighted(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/what\-cannot\-be\-copyrighted(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/what\-cannot\-be\-patented(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/what\-design\-rights\-protect(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/what\-designs\-are\-capable\-of\-being\-registered(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/what\-is\-a\-design\-rights(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/what\-is\-copyright(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/what\-is\-domain_name(\.html)?$ https://www.orakser.com/services/domain-registration.html
+RedirectMatch 301 ^/what\-is\-industrial\-design(\.html)?$ https://www.orakser.com/services/design-registration.html
+RedirectMatch 301 ^/what\-is\-licensing\-agreement(\.html)?$ https://www.orakser.com/services/licensing.html
+RedirectMatch 301 ^/what\-is\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/what\-is\-trade\-mark(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/who\-can\-apply\-for\-registration\-of\-copyright(\.html)?$ https://www.orakser.com/services/copyright-registration.html
+RedirectMatch 301 ^/why\-brand\-rights\-matter(\.html)?$ https://www.orakser.com/services/brand-protection.html
+RedirectMatch 301 ^/why\-do\-you\-need\-a\-patent(\.html)?$ https://www.orakser.com/services/patent-registration.html
+RedirectMatch 301 ^/why\-should\-a\-trademark\-be\-registered(\.html)?$ https://www.orakser.com/services/trademark-registration.html
+RedirectMatch 301 ^/why\-use\-a\-brand\-protection\-service(\.html)?$ https://www.orakser.com/services/brand-protection.html

@@ -1,6 +1,6 @@
 ---
-name: sound-design
-description: Comprehensive Hollywood/AAA-grade sound design intelligence — use whenever the user asks for help designing, critiquing, planning, scripting, or reasoning about sound, audio, music, dialogue, Foley, ambience, mixing, mastering, or spatial audio for film, TV, games, podcasts, trailers, or any audiovisual/audio-only project. Trigger this for tasks like "help me design the sound for this scene," "build a sound map for my script," "what should the Foley/ambience/music do here," "critique this mix," "plan a procedural audio system for a game," "explain why this sound choice works/doesn't work," or any request touching psychoacoustics, film sound theory, synthesis strategy, or audio storytelling. Also trigger for requests to build or refine Claude skills about sound design.
+name: "sound-design"
+description: "Hollywood/AAA sound design reasoning for film, TV, games, ads, podcasts: plan, critique or script dialogue, Foley, ambience, music, mix and spatial audio (Chion, Farnell, Sonnenschein frameworks)."
 ---
 
 # Sound Design Intelligence System

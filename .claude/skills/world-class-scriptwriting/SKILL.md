@@ -1,6 +1,6 @@
 ---
 name: "world-class-scriptwriting"
-description: "World-class scriptwriter and story architect. Deep-extracts frameworks from any attached screenwriting or storytelling book into a registry, then writes, outlines, critiques or rewrites scripts on any topic by choosing the best-fit framework. For films, shorts, ads, brand films, YouTube, reels, AI video, scenes and dialogue."
+description: "Scriptwriter and story architect: extracts frameworks from attached writing books, then writes, outlines, critiques or rewrites scripts (films, shorts, ads, brand films, YouTube, reels, AI video) with the best-fit framework."
 ---
 
 # World-Class Scriptwriting

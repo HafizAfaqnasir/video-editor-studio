@@ -227,3 +227,5 @@ npx playwright screenshot --wait-for-timeout=600 "file://$PWD/particles.html?t=1
 ## Reference files
 
 - `references/particle-recipes.md` — Complete canvas confetti, snow, and smoke systems; mouse attraction/repulsion; full simplex flow-field and curl-noise field with a rendered streaming look; the spatial-grid connected-dot background end to end; and a GPU `Points` system with per-particle life/seed attributes, additive glow, and respawn in the shader.
+
+> On this PC use `node F:/video-editor/tools/seek_shot.mjs anim.html 0 1.5 3` (after dot-sourcing `tools/f-drive-env.ps1`) instead of `scripts/seek-shot.sh`, which would download its own browser.

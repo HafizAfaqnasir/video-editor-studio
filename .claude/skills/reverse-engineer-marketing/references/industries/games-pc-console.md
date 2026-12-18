@@ -70,7 +70,7 @@ Load this pack for PC and console games and the studios and publishers behind th
 | A Next Fest demo that ends on a wishlist prompt | **launch**, **cro** |
 | A creator key campaign by tier and timing | **influencer-marketing** |
 | A Discord-led playtest that feeds reviews at launch | **community-marketing** |
-| A trailer and short-clip formula per channel | **video**, **social** |
+| A trailer and short-clip formula per channel | **mkt-video**, **social** |
 | An update or DLC treated as a relaunch | **launch**, **emails** |
 
 ## Metrics to Ask About

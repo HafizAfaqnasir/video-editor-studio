@@ -28,6 +28,62 @@
     "heygen": {
       "type": "http",
       "url": "https://mcp.heygen.com/mcp/v1/"
+    },
+    "openshorts": {
+      "type": "http",
+      "url": "https://mcp.openshorts.app/mcp"
+    },
+    "filmcraft": {
+      "command": "F:\\ArtCraft\\filmcraft\\filmcraft-cli.exe",
+      "args": [
+        "mcp"
+      ]
+    },
+    "photocraft": {
+      "command": "F:\\ArtCraft\\photocraft\\photocraft-cli.exe",
+      "args": [
+        "mcp",
+        "--headless",
+        "--automation-read-root",
+        "F:\\video-editor",
+        "--automation-write-root",
+        "F:\\video-editor\\work\\photocraft"
+      ]
+    },
+    "lightcraft": {
+      "command": "F:\\ArtCraft\\lightcraft\\lightcraft-0.22.0-windows-x64-portable\\lightcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--compact"
+      ]
+    },
+    "vectorcraft": {
+      "command": "F:\\ArtCraft\\vectorcraft\\vectorcraft-0.25.3-windows-x64-portable\\vectorcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--headless",
+        "--automation-read-root",
+        "F:\\video-editor",
+        "--automation-write-root",
+        "F:\\video-editor\\work\\vectorcraft"
+      ]
+    },
+    "pdfcraft": {
+      "command": "F:\\ArtCraft\\pdfcraft\\pdfcraft-0.23.2-windows-x64-portable\\pdfcraft-cli.exe",
+      "args": [
+        "mcp",
+        "--compact",
+        "--automation-read-root",
+        "F:\\video-editor",
+        "--automation-write-root",
+        "F:\\video-editor\\work\\pdfcraft"
+      ]
+    },
+    "openmontage-studio": {
+      "command": "C:\\Users\\USER\\AppData\\Local\\Programs\\OpenMontage Studio\\OpenMontage Studio.exe",
+      "args": [
+        "--mcp"
+      ]
     }
   }
 }

@@ -1,6 +1,6 @@
 ---
-name: ai-influencer-director
-description: Builds and runs a realistic, face-consistent AI influencer end to end — strategy, master portrait, angle sheets, scenes, video motion, voice, scripts, automation and DM funnel. Use when the user wants to create an AI influencer, generate its images or videos, or references an influencer profile from this skill.
+name: "ai-influencer-director"
+description: "Builds and runs a realistic, face-consistent AI influencer end to end — strategy, master portrait, angle sheets, scenes, video motion, voice, scripts, automation and DM funnel. Use when the user wants to create an AI influencer, generate its images or videos, or references an influencer profile from this skill."
 ---
 
 # AI Influencer Director — v3.0

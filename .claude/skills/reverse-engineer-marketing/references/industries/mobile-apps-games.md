@@ -79,7 +79,7 @@ PC and console games should load [games-pc-console.md](games-pc-console.md) inst
 | A paywall placed after the first personalized result | **paywalls** |
 | Onboarding that personalizes before asking for money | **onboarding** |
 | Creator-led launch on TikTok and YouTube | **influencer-marketing**, **social** |
-| Their winning short-form format, remade on your own warmed accounts with staged cadence | **social** (short-form guide), **video** |
+| Their winning short-form format, remade on your own warmed accounts with staged cadence | **social** (short-form guide), **mkt-video** |
 | High-volume paid creative with fast refresh | **ad-creative**, **ads** |
 | A web-to-app funnel with a quiz on the web | **cro**, **paywalls** |
 | Custom product pages matched to each ad audience | **aso**, **ad-creative** |

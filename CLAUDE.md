@@ -38,7 +38,7 @@ Intake -> `rough-cut` -> `audio-polish` -> `brand-style` (if a reference is in `
 - Feedback is saved into presets/styleguide/skills via `learn-preset`, never as one-off script hacks.
 
 ## User's own installed skills - use them inside the pipeline
-These come from the user's Claude account and a copy of each is also saved in `.claude/skills/` (copied 2026-11-29), so they work in this project even if the account plugin is turned off. The plugin name (`watch:watch`) and the local copy (`watch`) are the same skill; prefer the plugin version when both are listed, since it gets updates. Invoke them with the Skill tool at these points:
+These were the user's own Claude account skills. Since 2026-12-13 the copy in `.claude/skills/` is the master (also on GitHub and in `F:\afaq\skills`); the user is removing them from the Claude account, so edit the copy here. Other versions found in Claude are kept in `skills-archive/`. Also moved here from Claude on 2026-12-13: `cinematic-scene-director`, `marketing-strategy`, `out-of-box-concept-engine`, `photoshop-food-grade`, `world-class-personal-brand`, `world-class-web-design-agent`. Invoke them with the Skill tool at these points:
 
 | When | Skill | Use it for |
 |---|---|---|
@@ -122,6 +122,7 @@ Render with `--gl=angle --browser-executable=<chrome.exe in cache/puppeteer>`; t
 | ahujasid/mcp-for-blender (GPL-3.0) | `blender-mcp` | Blender 5.3 portable in `F:\Blender\blender-5.3.0-windows-x64` (prefs on F:), addon enabled, MCP in project `.mcp.json` (telemetry off). Socket test OK. |
 | yihui-dev/awesome-opus5-5-videos + joeseesun/opus-video-prompts | `opus-video-prompts` | Prompt libraries (703 + 18), read only. |
 | mrdoob/three.js, pmndrs/react-three-rapier, pmndrs/react-postprocessing (MIT) | `r3f-3d` (through Remotion in `studio/reel-studio`) | Clones for docs/examples (three.js without files >300 KB). Installed in `studio/reel-studio`: drei 9, rapier 1.5, postprocessing 2. Test `src/r3f-test` (baked physics + bloom) rendered OK. |
+| ManimCommunity/manim (3Blue1Brown-style explainers, MIT) | `manim` | Added 2026-12-12. Own venv `repos/manim/.venv` (v0.22.1 + typst). Test renders OK in 9:16 and 16:9. Formulas with `MathTypst`; LaTeX is not installed. |
 | librosa/librosa (beat sync) | `beat-sync` + `tools/beat_sync.py` (beats/downbeats/onsets -> seconds + frames) | librosa 0.10.2 already in `.venv`; tested. |
 
 ## Creative website skills (added 2026-12-07)
@@ -140,6 +141,40 @@ Website design/animation skills (38). Source zip kept in `cache/skill_downloads/
   - Emmraan/agent-skills (only its `animation-webgl` picks that were new): `emmraan-react-three-fiber` (renamed; we already had `react-three-fiber`), `motion`, `microinteractions`, `game-developer`, `steve-jobs-design-review`. Its GSAP/anime/Babylon/etc. copies were skipped as duplicates.
   - Which to use: website brief -> `world-class-creative-web`; 3D hero -> `immersive-3d-web` + `threejs-animation`; Three.js bugs -> `threejs-errors-*`; visual 3D design the user wants to keep editing -> `spline`.
 - Websites go in their own folder (e.g. `F:\video-editor\web\<name>\` or a new project), not inside the video pipeline folders. npm packages per site, with `tools\f-drive-env.ps1` dot-sourced first.
+
+## "GitHub skills" PDF set (added 2026-12-12, clones in `repos/pdf-skills/<owner>_<repo>`)
+Partial clones (skill folders and source, large media left out). Most of the PDF's video repos were already installed. Third-party hooks were **not** installed.
+Dot-source `tools\f-drive-env.ps1` before running their scripts: it sets `NODE_PATH` (Playwright shim `tools/pw-shim` that starts our Chrome, plus axe-core). Python for these skills: `repos\pdf-skills\.venv\Scripts\python.exe` (never the main `.venv`).
+- **Video:** `cth-animate` (cth9191/animate, renamed because `animate` is our reel-style menu; gallery test OK), `brag` / `brag-slim` (launch video from a project or URL, HyperFrames), `openmontage` (AGPL engine run from its clone, 36 of 165 tools available without keys/GPU; no full render tested), `openshorts` (cloud service: MCP `openshorts` is in `.mcp.json`, the user signs in with their own account; uploads the video: ask first), `voicestudio` (app 0.6.0 installed in `F:\VoiceStudio\app`, user variables `OMNIVOICE_*` point to F: and CPU; its first-run setup, which downloads the runtime, is **not done yet**: choose F: under App environment > Change).
+- **3D / Blender:** `blueprint` (sketch/plan -> 3D house film), `blender-by-parts`, `blender-to-web`, `anymachine`.
+- **Websites:** `impeccable`, `design-taste-frontend` (taste-skill), `hallmark`, `awwwards`, `jury` (scores a site), `clone-site` + `dom-clone` + `shader-extract` + `remix-site`, `oil-motion` (AI part needs a ZenMux key), `scroll-world` (Higgsfield/Monid, paid), `react-bits`, `design-md`.
+  `world-class-creative-web` stays the default for a website brief; use one of these when the user names it, or `jury` / `impeccable` for critique and polish. Load one design skill per job, not several.
+  `impeccable`: engine 0.1.42 installed in `cache/impeccable` (checksum verified); `IMPECCABLE_HOME` is set in `f-drive-env.ps1`.
+- **Docs / business / planning:** `ppt-master` (editable PPTX), `free-tools`, `grill-me` / `grilling`, `arena` (manual only: up to 100 sub-agents, very costly), `egm` (manual only), `security-audit` (Cloudflare), and from addyosmani/agent-skills `spec-driven-development`, `planning-and-task-breakdown`, `incremental-implementation`, `test-driven-development`, `context-engineering` (for code projects, not video edits).
+- **Cloned, not active:** `Panniantong_Agent-Reach` (uses logged-in browser cookies), `every-app_open-seo` (12 skills that need an OpenSEO account and clash with our `seo-*`), the rest of `addyosmani_agent-skills`.
+- Not installed: animation-forge and awwwards-motion (no license), and the PDF's server apps (Chatwoot, Twenty, Dify, Listmonk, Postiz), which are not skills and need Docker/hosting.
+
+## "Complete Master Guide" PDF set (added 2026-12-12, clones in `repos/guide-skills/<owner>_<repo>`)
+91 items; most skills in it were already here. New ones:
+- **Editors with a timeline:** `filmcraft` (FilmCraft 0.21.1, Premiere-style, `F:\ArtCraft\filmcraft`) and `photocraft` (PhotoCraft 0.24.6, Photoshop-style with PSD, early alpha, `F:\ArtCraft\photocraft`). Portable, checksums verified, MCP servers `filmcraft` and `photocraft` in `.mcp.json` (restart the session to load them). Tested: FilmCraft import -> sequence -> MP4 export (software only, ~4.6 fps at 1080x1920), PhotoCraft PNG -> PSD. FFmpeg stays the default for masters.
+- **Rest of the ArtCraft suite:** `lightcraft` (Lightroom-style, 0.22.0), `vectorcraft` (Illustrator-style, 0.25.3), `pdfcraft` (Acrobat-style, 0.23.2) in `F:\ArtCraft`, same setup: checksums verified, CLI tested, MCP servers answer. App windows of the suite not tested.
+- **Skills:** `motionsites-web-builder` (site from a finished reference design; its examples/media may be used in sites, not resold), `playwright-cli` (tested with our Chrome), `find-skills`, `cad` (text-to-cad, tool in `cache/uv-tools`, STEP + GLB + picture tested), `doc-web-research` (Docling PDF/Office -> Markdown, Crawl4AI through `tools/crawl_page.py`; own venv `repos/guide-skills/.venv`; both tested).
+- **Cloned, not active:** `growthenginenowoslawski_coldoutboundskills` (52 cold-email/lead skills, mostly for paid services), the other 8 text-to-cad skills (PCB, FEA, 3D print...).
+- **Not installed:** server apps (CRM, invoicing, helpdesk, CCTV, analytics), Mac/VR/hardware items, account-based services (Honcho, Zapier, 21st.dev, Oxylabs, Apify, TREG), and Scrapling / browser-use (bot-check bypass focus, or needs its own LLM key).
+
+## Marketing skills by Corey Haines (added 2026-12-12, MIT, clone `repos/pdf-skills/coreyhaines31_marketingskills`)
+46 more marketing skills are active (advice and copy; nothing installed, no keys): `ads`, `ad-creative`, `copywriting`, `copy-editing`, `social`, `emails`, `sms`, `cold-email`, `offers`, `pricing`, `launch`, `influencer-marketing`, `marketing-plan`, `marketing-ideas`, `marketing-psychology`, `ai-seo`, `schema`, `link-building`, `analytics`, `conversion-tracking` and others.
+- Renamed: `mkt-video` and `mkt-image` (upstream `video` / `image`), so they don't compete with our video pipeline. Video edits still go to `make-video` / `edit-video` / `cs-make-video`.
+- Not copied, because we already had a skill with that name: `content-strategy`, `cro`, `customer-research`, `lead-magnets`, `marketing-council`, `seo-audit` (upstream versions are in the clone).
+- `product-marketing` writes `.agents/product-marketing.md`, which the others read: keep one per client/brand, don't mix brands.
+- Their `tools/clis/*.js` need paid accounts/keys: only when the user asks. Never send, post or spend without a clear yes.
+
+## OpenMontage Studio (added 2026-12-13)
+- Desktop app (beta) signed in with the user's own OpenMontage account; installed by its installer in `C:\Users\USER\AppData\Local\Programs\OpenMontage Studio` (no choice of drive).
+- Connected to this project as MCP server `openmontage-studio` (`.mcp.json`, `--mcp`; 15 tools: setup_guide, preflight, production, review, jobs, workspace...). Tested: tools list OK.
+- Set up 2026-12-13: signed in, Full access on (the user ticked it), production folder `F:\video-editor\work\openmontage`. No media providers connected yet (free tools only). Without a session restart, call its tools from the shell: `.venv\Scripts\python.exe -I tools\om_studio_call.py <tool> '<json>'`.
+- It uses credits (300 free at first) and saves prompts/scripts on its servers: ask before any credit spend or AI-media provider choice, and keep client scripts out unless the user says so.
+- Our own pipeline (`/make-video`, `edit-video`) stays the default; the open-source engine is the `openmontage` skill. Use Studio when the user names it.
 
 ## ComfyUI (added 2026-12-07)
 - Comfy Desktop v0.42.1 (update skipped: GitHub stalls on this network), build in `F:\ComfyUI\ComfyUI (1)\ComfyUI`, runs `--cpu` at http://127.0.0.1:8188. Models in `...\ComfyUI\models\<folder>`.
@@ -170,3 +205,27 @@ The machine facts above are for the Windows laptop. In a cloud session the proje
 - Only use music/SFX the user has rights to (royalty-free / YouTube Audio Library / own files).
 - After the user gives feedback, change the preset (via `learn-preset`) rather than hard-coding fixes in scripts.
 - Reply to the user in Roman Urdu if they write in Roman Urdu.
+
+## Client AI reels A to Z (added 2026-12-11)
+- `ai-brand-reel-a2z`: full playbook from the Ocean Mall "Sunday plans?" reel - research -> relatable idea -> treatment -> Flow assets + Omni video -> Remotion edit (chat/caption graphics) -> mix -> expert QC -> client fixes -> delivery. Reusable code in its `scripts/`, prompts in `references/`.
+
+## Presentation skills (added 2026-12-15, clones in `repos/presentation-skills/<owner>_<repo>`)
+All MIT. Our own PPTX route (pptxgenjs + Morph/animation XML post-processing, e.g. `work/skyia_deck/deck.js`) stays the default when the user asks for PowerPoint.
+| Skill | Use it for | Status |
+|---|---|---|
+| `animated-presentation` (janith-official) | Cinematic single-file HTML keynote: 1920x1080 stage, scene timeline, evolving diagrams, count-ups, speaker notes | No deps. Tested: `CHROME=<cache/puppeteer chrome.exe> bash .claude/skills/animated-presentation/scripts/snapshot.sh deck.html out/` rendered 6 scenes, no console errors |
+| `presentation` (thedesignproject) | Single-file HTML deck, CSS animations, bullet reveal, parallax | No deps |
+| `present` (glebis) | HTML article + slides with narration | Narration/images need ElevenLabs / OpenAI keys (paid): ask first; works without audio |
+| `slidev` (slidevjs) | Markdown/Vue developer decks, export PDF/PPTX | Needs a Slidev npm project (Node 26 OK); nothing installed yet |
+- Not installed: TriasJ `create-revealjs-presentations` (repo has no license file; also depends on its own fetch-media/image-generation skills). Clone kept for reference.
+- glebis/claude-skills clone is partial (one path is invalid on Windows); only `present/` is used.
+
+## Vertex Vision clients (added 2026-12-18)
+Each client has the same context as its claude.ai project: a folder with `CLAUDE.md` (instructions, skill router, links), brand bible and `00_CREATIVE_OS.md`, plus a skill that triggers on the client's name.
+| Client | Folder | Skill |
+|---|---|---|
+| Optimum Vision (digital signage) | `work/optimum_vision/` | `client-optimum-vision` |
+| Skyia (home automation, lighting decks) | `work/skyia_project/` | `client-skyia` |
+| NHIS, New Horizon Integration Systems (BMS/ELV) | `work/nhis_project/` | `client-nhis` |
+- For any work for one of these clients, call its skill first (or open a session in its folder). Never mix their facts; Skyia and NHIS are sister companies.
+- After editing a `CLAUDE_PROJECT_SETUP.md`, rerun `.venv\Scripts\python.exe -I work\build_client_code_context.py` to refresh the folder `CLAUDE.md` and the skill.

@@ -250,3 +250,5 @@ npx playwright screenshot --wait-for-timeout=600 "file://$PWD/scene.html?t=1.5" 
 
 - `references/r3f-and-perf.md` — Full AnimationMixer crossfade and one-shot handling, useFrame patterns (clock, pointer, lerp), drei ScrollControls scroll-linked camera, InstancedMesh per-frame animation with color, pixel-ratio and adaptive resolution, complete dispose-on-unmount routine, and postprocessing (UnrealBloom, DepthOfField/bokeh) for both vanilla Three and R3F.
 - `references/resource-disposal.md` — Complete GPU resource disposal: full disposal utility (all map slots, shader uniforms, render targets, env maps, skinned meshes), EffectComposer/render-target teardown, full renderer teardown, R3F leak cases and the useMemo+cleanup pattern, ref/texture/GLTF cleanup recipes, `<DisposeOnUnmount>` helper, shared-resource and InstancedMesh strategies, `renderer.info` leak-test harness, and HMR safety.
+
+> On this PC use `node F:/video-editor/tools/seek_shot.mjs anim.html 0 1.5 3` (after dot-sourcing `tools/f-drive-env.ps1`) instead of `scripts/seek-shot.sh`, which would download its own browser.
