@@ -185,6 +185,21 @@ Dot-source `tools\f-drive-env.ps1` before running their scripts: it sets `NODE_P
 - Free voice: Kokoro-82M v1.0 (Apache-2.0), `tools/kokoro_tts.py`, run with `repos\contentskills\.tools\venv-voice\Scripts\python.exe` (kokoro-onnx 0.6.1 already there; nothing installed in `.venv`).
   Model + 28 English voices in `assets/voice-models/kokoro-v1.0` (from HF onnx-community, since GitHub stalls). Character voice = `bible.kokoro_voice` / `kokoro_speed`; wavs go to `work/influencer_<slug>/voice/`. No lip-sync locally.
 
+## Cloud session (claude.ai/code, Linux) - added 2026-12-13
+The machine facts above are for the Windows laptop. In a cloud session the project is at `/home/user/video-editor-studio`:
+- Setup: `bash setup.sh` (Linux twin of `setup.ps1`): shallow submodules in `repos/`, `.venv` (WhisperX 3.3.1, torch/torchaudio 2.8 pinned, numpy 1.26.4), `studio/` + `studio/reel-studio` npm.
+- Run scripts with `.venv/bin/python tools/<script>.py`. FFmpeg is `/usr/bin/ffmpeg` (6.1). 4 CPU, 16 GB RAM, no GPU.
+- Chrome for Remotion: `--browser-executable=$(ls /opt/pw-browsers/chromium-*/chrome-linux*/chrome | head -1)` (tested: `npx remotion still src/index.ts TextCard`).
+- Whisper models need `huggingface.co` in the environment's allowed hosts. Not available in the cloud: ComfyUI, Blender, Pinokio, the Windows `F:\` paths in `.mcp.json`.
+
+## Owner's other GitHub repos: `my-github/` (added 2026-12-13)
+- `my-github/` (git-ignored, never pushed: some repos are private) holds clones of all the owner's other GitHub repos, every branch
+  (default in `my-github/<repo>`, others in `my-github/_branches/<repo>/<branch>`). Index with what each is: `my-github/INDEX.md`.
+- Public ones are re-cloned by `bash tools/sync_my_github.sh` (also run from `setup.sh`). Private ones: attach them in the session
+  (add_repo; `list_repos` shows them) and clone into `my-github/<repo>`.
+- Skills found in them: `neon`, `neon-postgres` (Neon's Apache-2.0 agent-skills, now in `.claude/skills/`); the portfolio's `seo` skill
+  is the same as our `universal-seo`. `awesome-ai-video-agents` is a catalog of ~930 external video skills/MCP servers (read `AGENTS.md`/`catalog.json` to pick one).
+
 ## Rules
 - Always stop at the human review step unless the user says to skip it.
 - Only use music/SFX the user has rights to (royalty-free / YouTube Audio Library / own files).

@@ -78,3 +78,6 @@ work/asma_ul_husna/asma_v4_review.mp4
 
 # --- Remotion render frames (rebuildable, 2.7 GB) ---
 studio/reel-studio/out/
+
+# Clones of the owner's other GitHub repos (some private) - local only, never pushed
+/my-github/
