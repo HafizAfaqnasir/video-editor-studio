@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A · Tag Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#0A0C0B;--panel:#0F1412;--line:#1F2925;--ink:#F1F3EE;--muted:#8E9A93;--sig:#2EE59B;--amber:#FFB224;--paper:#F3F1EA}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ground);color:var(--ink);font-family:Manrope,sans-serif;width:1440px;height:900px;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:120px 120px;opacity:.35;mask-image:radial-gradient(80% 90% at 30% 40%,#000,transparent)}
+header{position:absolute;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid var(--line);font:500 12px/1 "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;color:var(--muted);z-index:5}
+.wm{font:400 22px/1 Fraunces;letter-spacing:-.02em;text-transform:none;color:var(--ink);display:flex;gap:10px;align-items:center}
+.wm i{width:9px;height:9px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 5px rgba(46,229,155,.15)}
+nav{display:flex;gap:34px} nav b{color:var(--ink);font-weight:500}
+.rec{display:flex;gap:8px;align-items:center;color:var(--sig)} .rec i{width:7px;height:7px;border-radius:50%;background:var(--sig);animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.2}}
+main{position:absolute;top:64px;left:0;right:420px;bottom:0;padding:46px 48px 0;z-index:3}
+.kicker{font:500 12px/1 "JetBrains Mono";letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;gap:14px;align-items:center}
+.kicker code{color:var(--sig);border:1px solid rgba(46,229,155,.35);padding:5px 8px;border-radius:2px;letter-spacing:.04em;text-transform:none}
+h1{font:300 100px/.92 Fraunces;letter-spacing:-.045em;margin-top:30px;font-variation-settings:"opsz" 144}
+h1 em{font-style:italic;color:var(--sig);position:relative;white-space:nowrap}
+h1 .sel{background:rgba(46,229,155,.14);box-shadow:inset 0 -3px 0 var(--sig);padding:0 .06em}
+.tag{position:absolute;font:500 11px/1 "JetBrains Mono";letter-spacing:.06em;color:var(--ground);background:var(--sig);padding:5px 7px;border-radius:2px;white-space:nowrap}
+.tag.t1{top:4px;right:-118px;left:auto}
+.tag::after{content:"";position:absolute;left:8px;bottom:-5px;border:5px solid transparent;border-top-color:var(--sig);border-bottom:0}
+.lede{max-width:440px;margin-top:30px;font-size:17px;line-height:1.55;color:#C9D1CB}
+.cta{display:flex;gap:28px;align-items:center;margin-top:34px}
+.btn{background:var(--sig);color:var(--ground);font:700 13px/1 "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;padding:20px 26px;border-radius:2px;display:flex;gap:14px;align-items:center}
+.btn small{font-weight:500;opacity:.6;letter-spacing:.04em;text-transform:none}
+.link{font:500 13px/1 "JetBrains Mono";letter-spacing:.08em;color:var(--ink);border-bottom:1px solid var(--muted);padding-bottom:6px}
+/* portrait as a detected subject */
+.subject{position:absolute;right:400px;bottom:96px;width:420px;height:600px;z-index:2}
+.subject img{position:absolute;bottom:0;right:0;height:100%;filter:grayscale(1) contrast(1.15) brightness(.92);mask-image:linear-gradient(#000 78%,transparent)}
+.bbox{position:absolute;left:110px;top:28px;width:230px;height:280px;border:1px solid var(--sig)}
+.bbox::before,.bbox::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--sig)}
+.bbox::before{left:-2px;top:-2px;border-right:0;border-bottom:0}.bbox::after{right:-2px;bottom:-2px;border-left:0;border-top:0}
+.bbox .tag{top:-26px;left:-1px}
+.rim{position:absolute;inset:auto -60px -40px -40px;height:70%;background:radial-gradient(50% 60% at 60% 60%,rgba(46,229,155,.25),transparent 70%);z-index:-1}
+/* console */
+aside{position:absolute;top:64px;right:0;bottom:0;width:420px;background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column;font-family:"JetBrains Mono"}
+.ch{padding:22px 24px 16px;border-bottom:1px solid var(--line)}
+.ch h2{font:500 12px/1 "JetBrains Mono";letter-spacing:.16em;text-transform:uppercase;color:var(--ink);display:flex;justify-content:space-between}
+.ch h2 span{color:var(--sig)}
+.ch p{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.5}
+.meters{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.m{padding:14px 24px;border-right:1px solid var(--line)} .m:last-child{border:0}
+.m b{display:block;font:400 26px/1 Fraunces;color:var(--ink)} .m b i{font-style:normal;color:var(--sig)}
+.m span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.log{flex:1;overflow:hidden;padding:8px 0;position:relative}
+.log::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,var(--panel))}
+.ev{display:grid;grid-template-columns:70px 1fr auto;gap:10px;padding:11px 24px;font-size:12px;border-bottom:1px solid rgba(31,41,37,.6);align-items:start}
+.ev time{color:var(--muted)}
+.ev b{color:var(--ink);font-weight:500} .ev em{font-style:normal;color:var(--muted);display:block;font-size:11px;margin-top:4px}
+.ok{color:var(--sig);font-size:11px;white-space:nowrap}
+.ev.new{background:linear-gradient(90deg,rgba(46,229,155,.10),transparent);box-shadow:inset 2px 0 0 var(--sig)}
+.ev.warn .ok{color:var(--amber)}
+.cf{padding:14px 24px;border-top:1px solid var(--line);font-size:10.5px;color:var(--muted);letter-spacing:.04em;line-height:1.5}
+/* stats */
+.stats{position:absolute;left:48px;right:468px;bottom:0;height:96px;z-index:4;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);align-items:center;background:linear-gradient(transparent,rgba(10,12,11,.9) 30%)}
+.s b{font:300 34px/1 Fraunces;letter-spacing:-.02em;color:var(--sig)} .s b.am{color:var(--amber)}
+.s span{display:block;margin-top:8px;font:500 10.5px/1 "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.cursor{position:absolute;left:150px;top:648px;width:18px;height:18px;border:1.5px solid var(--sig);border-radius:50%;z-index:9}
+.cursor::after{content:"click → generate_lead";position:absolute;left:24px;top:2px;font:500 10.5px "JetBrains Mono";color:var(--sig);white-space:nowrap}
+</style></head><body>
+<div class="grid"></div>
+<header><div class="wm"><i></i>Salman Khan</div><nav><b>Index</b><span>The record</span><span>Services</span><span>About</span></nav><div class="rec"><i></i>Measuring this visit</div></header>
+<main>
+  <div class="kicker">Performance marketing · USA UK UAE KSA PK <code>gtm.js ✓ ga4 ✓ capi ✓</code></div>
+  <h1>Every dollar<br>you spend,<br><em><span class="sel">traceable</span><span class="tag t1">event · traced</span></em><br><em>to revenue.</em></h1>
+  <p class="lede">I plan, buy and scale paid media, and I build the measurement underneath it first. The panel on the right is that measurement, running on this page, on you.</p>
+  <div class="cta"><span class="btn">Book a call <small>fires generate_lead</small></span><span class="link">Read the record →</span></div>
+</main>
+<div class="subject"><div class="rim"></div><img src="salman.webp" alt=""><div class="bbox"><span class="tag">person · consultant · 15 yrs · conf 0.99</span></div></div>
+
+<div class="stats">
+  <div class="s"><b>US$1M</b><span>media managed, 3 yrs</span></div>
+  <div class="s"><b><i style="font-style:normal;color:var(--amber)">1.4×</i> → 3.8×</b><span>ROAS, spend tripled</span></div>
+  <div class="s"><b>64,800</b><span>purchases tracked</span></div>
+  <div class="s"><b>13</b><span>live accounts</span></div>
+</div>
+<aside>
+  <div class="ch"><h2>Signal console <span>● live</span></h2><p>Events from this visit, in this browser. Each one is counted once, the way your conversions should be. Nothing here leaves your device.</p></div>
+  <div class="meters"><div class="m"><b>00:14</b><span>engaged</span></div><div class="m"><b>38<i>%</i></b><span>scrolled</span></div><div class="m"><b>1<i>×</i></b><span>deduped</span></div></div>
+  <div class="log">
+    <div class="ev new"><time>00:14.20</time><div><b>scroll</b><em>percent_scrolled: 38 · section: hero</em></div><span class="ok">✓ ✓ → 1</span></div>
+    <div class="ev"><time>00:09.87</time><div><b>user_engagement</b><em>engagement_time_msec: 9870</em></div><span class="ok">✓ ✓ → 1</span></div>
+    <div class="ev warn"><time>00:06.41</time><div><b>page_view</b> <span style="color:var(--amber)">× 2</span><em>browser + server sent the same event</em></div><span class="ok">dedup → 1</span></div>
+    <div class="ev"><time>00:03.02</time><div><b>first_visit</b><em>source: direct · device: desktop · Chrome</em></div><span class="ok">✓ ✓ → 1</span></div>
+    <div class="ev"><time>00:00.41</time><div><b>consent_default</b><em>ad_storage: denied · analytics: granted</em></div><span class="ok">✓</span></div>
+    <div class="ev"><time>00:00.12</time><div><b>gtm.js</b><em>container loaded · 3 tags · 0 errors</em></div><span class="ok">✓</span></div>
+  </div>
+  <div class="cf">event_id 7f3a·c21e — browser ✓ server ✓ — counted once</div>
+</aside>
+</body></html>

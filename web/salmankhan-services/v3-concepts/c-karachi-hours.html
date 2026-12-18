@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>C · Karachi hours</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--g:#101211;--board:#161918;--flap:#1E2221;--ink:#F2EFE6;--muted:#8B928D;--line:#262B29;--sig:#2EE59B;--amber:#FFB224}
+*{box-sizing:border-box;margin:0}
+body{background:var(--g);color:var(--ink);font-family:Manrope;width:1440px;height:900px;overflow:hidden;position:relative}
+header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid var(--line);font:500 11.5px "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wm{font:300 22px Fraunces;letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+nav{display:flex;gap:30px}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;padding:44px 48px 0}
+h1{font:300 86px/.95 Fraunces;letter-spacing:-.04em}
+h1 em{font-style:italic;color:var(--amber)}
+.lede{margin-top:26px;font-size:17px;line-height:1.55;color:#C9CEC9;max-width:500px}
+.btn{display:inline-flex;gap:12px;margin-top:26px;background:var(--amber);color:#111;font:700 12.5px "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase;padding:18px 24px}
+.ph{position:relative;height:430px}
+.ph img{position:absolute;right:30px;bottom:0;height:470px;filter:grayscale(1) contrast(1.1) brightness(.9);mask-image:linear-gradient(#000 80%,transparent)}
+.ph .lamp{position:absolute;right:120px;top:40px;width:300px;height:300px;border-radius:50%;background:radial-gradient(rgba(255,178,36,.28),transparent 65%)}
+.board{position:absolute;left:48px;right:48px;bottom:40px;background:var(--board);border:1px solid var(--line);padding:18px 22px 20px}
+.bh{display:grid;grid-template-columns:190px 1fr 210px 150px;gap:18px;font:500 10.5px "JetBrains Mono";letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:190px 1fr 210px 150px;gap:18px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.fl{display:flex;gap:3px}
+.fl span{width:25px;height:36px;background:var(--flap);border-radius:3px;display:grid;place-items:center;font:700 20px "JetBrains Mono";color:var(--ink);position:relative;box-shadow:inset 0 -1px 0 rgba(0,0,0,.6)}
+.fl span::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.65)}
+.fl.g span{color:var(--sig)} .fl.a span{color:var(--amber)}
+.fl span.mid{transform:perspective(80px) rotateX(-40deg);transform-origin:50% 100%;opacity:.7}
+.tz{font:500 12px "JetBrains Mono";color:var(--muted);letter-spacing:.08em}
+.tz b{color:var(--ink);font-weight:500}
+.you{color:var(--sig)}
+.st{font:700 11px "JetBrains Mono";letter-spacing:.14em;text-transform:uppercase}
+.st.on{color:var(--sig)} .st.on::before{content:"● "} .st.sl{color:var(--muted)}
+</style></head><body>
+<header><span class="wm">Salman Khan</span><nav><span>Index</span><span>The record</span><span>Services</span><span>About</span></nav><span>KHI 21:04 PKT</span></header>
+<div class="top">
+ <div><h1>Your market closes.<br><em>Your accounts don't.</em></h1>
+ <p class="lede">I run paid media for five markets from Karachi. The measurement is built first, so every dollar is traceable to revenue, whichever time zone it was spent in.</p>
+ <span class="btn">Book a call · your morning →</span></div>
+ <div class="ph"><div class="lamp"></div><img src="salman.webp" alt=""></div>
+</div>
+<div class="board">
+ <div class="bh"><span>City</span><span>Local time</span><span>Market</span><span>Status</span></div>
+ <div class="row"><div class="fl g"><span>K</span><span>H</span><span>I</span></div><div class="fl"><span>2</span><span>1</span><span>:</span><span>0</span><span>4</span></div><div class="tz"><b>Karachi</b> · base</div><div class="st on">Desk open</div></div>
+ <div class="row"><div class="fl"><span>D</span><span>X</span><span>B</span></div><div class="fl"><span>2</span><span>0</span><span>:</span><span>0</span><span class="mid">4</span></div><div class="tz"><b>UAE</b> · dental, 3 yrs</div><div class="st on">Live</div></div>
+ <div class="row"><div class="fl"><span>L</span><span>O</span><span>N</span></div><div class="fl"><span>1</span><span>6</span><span>:</span><span>0</span><span>4</span></div><div class="tz"><b>United Kingdom</b></div><div class="st on">Live</div></div>
+ <div class="row"><div class="fl a"><span>N</span><span>Y</span><span>C</span></div><div class="fl a"><span>1</span><span>1</span><span>:</span><span>0</span><span>4</span></div><div class="tz you"><b class="you">You are here</b> · USA</div><div class="st on" style="color:var(--amber)">Your morning</div></div>
+</div>
+</body></html>
