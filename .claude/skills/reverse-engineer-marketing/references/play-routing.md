@@ -21,7 +21,7 @@ Every play in a teardown names the skill that runs it and, for repeat work, the 
 | A free tool or calculator earning traffic | **free-tools** | (none; one-off build) |
 | Long-running ads on a network | **ads** for structure, **ad-creative** for creative | The daily-creative-drop loop, the ad-fatigue loop |
 | Founder posts with numbers driving reach | **social** | The content-repurposing loop |
-| A content format or formula winning on a channel | **social** (short-form scripts and posts), **video** for production | The niche-outlier loop |
+| A content format or formula winning on a channel | **social** (short-form scripts and posts), **mkt-video** for production | The niche-outlier loop |
 | Creators teaching the product | **influencer-marketing** | The creator-scouting loop |
 | A launch, launch week, or Product Hunt spike | **launch** | The launch-reaction loop |
 | Press or podcast runs | **public-relations** | The newsjacking loop |

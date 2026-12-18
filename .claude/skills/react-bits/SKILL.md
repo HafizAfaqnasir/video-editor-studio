@@ -1,17 +1,10 @@
 ---
 name: react-bits
-description: React Bits component library (DavidHDev/react-bits), cloned locally - 100+ animated React components: text animations, backgrounds (Aurora, Balatro, shaders), micro-interactions, cursors, cards. Use when a website, landing page or video frame needs a ready-made animated React component, background or text effect, or the user names React Bits.
+description: Find and use React Bits components (animated text, backgrounds, cursors, cards, galleries for React/Next.js). Use when a website or Remotion scene needs a ready-made animated React component or the user names React Bits.
 ---
-
-# React Bits (local copy)
-
-Source: /home/user/app.txt/video-editor-studio/repos/web/DavidHDev_react-bits (MIT; credit React Bits in the project if the license asks).
-
-Components live in `src/content/<Category>/<Name>/<Name>.jsx` with a matching `.css`:
-- `TextAnimations`, `Animations`, `Backgrounds`, `Components`, `Micro`
-
-How to use:
-1. List what exists: `ls /home/user/app.txt/video-editor-studio/repos/web/DavidHDev_react-bits/src/content/<Category>`.
-2. Read the component file and its CSS; note its npm dependencies from its imports (for example gsap, motion, ogl, three).
-3. Copy the files into the project, install only the imports it uses, and adapt props.
-Variants in other styles (TypeScript, Tailwind) may be under `src/ts-default`, `src/tailwind`, `src/ts-tailwind` if present.
+# React Bits (local source library)
+Source: `F:\video-editor\repos\pdf-skills\DavidHDev_react-bits\src` - `content` (JS + CSS), `tailwind`, `ts-default`, `ts-tailwind`; usage examples in `demo`, props in `constants/code`.
+1. Search names with Glob/Grep, pick the variant that matches the project, read the file, copy it into the project with its CSS.
+2. Install only the npm packages that component imports (dot-source `tools\f-drive-env.ps1` first).
+3. In Remotion, replace time- or pointer-driven motion with `useCurrentFrame()`; otherwise frames flicker.
+License: MIT + Commons Clause. Using components inside a site or video is fine; don't sell or republish the components themselves as a library.

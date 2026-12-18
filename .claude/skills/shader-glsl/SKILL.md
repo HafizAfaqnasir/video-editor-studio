@@ -208,3 +208,5 @@ npx playwright screenshot --wait-for-timeout=600 "file://$PWD/shader.html?t=2.0"
 ## Reference files
 
 - `references/glsl-cookbook.md` — Full value and simplex noise + fbm implementations, IQ cosine-palette recipes, the complete SDF shape library with boolean ops and rounding, domain warping, all three image transitions (dissolve/displacement/glitch) as complete shaders, Three.js uniform/texture wiring, GLSL ES 3.00 migration, and mobile precision gotchas.
+
+> On this PC use `node F:/video-editor/tools/seek_shot.mjs anim.html 0 1.5 3` (after dot-sourcing `tools/f-drive-env.ps1`) instead of `scripts/seek-shot.sh`, which would download its own browser.

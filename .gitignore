@@ -57,3 +57,24 @@ work/asma_ul_husna/v2_noaudio.mp4
 # --- work/ stays local (only asma_ul_husna was uploaded) ---
 work/*
 !work/asma_ul_husna/
+
+# --- more files over 100 MB (added 2026-12-18) ---
+studio/reel-studio/public-orakser/orakser/s1_fg.mov
+studio/reel-studio/public-orakser/orakser/s3_fg.mov
+studio/reel-studio/public-orakser/orakser/s4_fg.mov
+studio/reel-studio/public-orakser/orakser/s6_fg.mov
+studio/reel-studio/public-orakser/orakser/s7_fg.mov
+studio/reel-studio/out/*/bundle/
+checkpoints/MossFormer2_SE_48K/last_best_checkpoint.pt
+output/Skyia Company Profile 4K.mp4
+work/asma_ul_husna/asma_v3_review.mp4
+work/asma_ul_husna/asma_v4_review.mp4
+
+# --- Vertex Vision client studios (pushed 2026-12-18) ---
+!work/optimum_vision/
+!work/skyia_project/
+!work/nhis_project/
+!work/build_client_code_context.py
+
+# --- Remotion render frames (rebuildable, 2.7 GB) ---
+studio/reel-studio/out/

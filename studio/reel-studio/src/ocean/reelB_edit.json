@@ -1,0 +1,58 @@
+{
+ "fps": 24,
+ "total": 912,
+ "segs": [
+  {
+   "id": "s1_bedroom",
+   "in": 1.5,
+   "from": 0,
+   "frames": 126
+  },
+  {
+   "id": "s2_rescue",
+   "in": 3.1,
+   "from": 126,
+   "frames": 106
+  },
+  {
+   "id": "s3_boutique",
+   "in": 3.5,
+   "from": 232,
+   "frames": 96
+  },
+  {
+   "id": "s4_heels",
+   "in": 0.6,
+   "from": 328,
+   "frames": 62
+  },
+  {
+   "id": "s5_jhumka",
+   "in": 5.0,
+   "from": 390,
+   "frames": 70
+  },
+  {
+   "id": "s6_salon",
+   "in": 3.5,
+   "from": 460,
+   "frames": 106
+  },
+  {
+   "id": "s7_entry",
+   "in": 0.2,
+   "from": 566,
+   "frames": 101
+  },
+  {
+   "id": "s8_phuppo",
+   "in": 0.5,
+   "from": 667,
+   "frames": 168
+  }
+ ],
+ "end": {
+  "from": 835,
+  "frames": 77
+ }
+}

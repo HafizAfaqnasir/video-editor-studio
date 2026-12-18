@@ -71,7 +71,7 @@ With approval, under the user's real identity:
 | Retailer launch announcements and PR | **public-relations**, **launch** |
 | Store locator and "where to buy" pages for search | **programmatic-seo**, **seo-audit** |
 | Email capture with coupons and recipes | **emails**, **lead-magnets** |
-| Social content formats that drive store visits | **social**, **video** |
+| Social content formats that drive store visits | **social**, **mkt-video** |
 | DTC bundles and subscriptions as a sampler | **offers**, **pricing** |
 
 ## Metrics to Ask About

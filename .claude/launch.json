@@ -4,20 +4,71 @@
     {
       "name": "remotion-studio",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["--prefix", "studio", "run", "remotion", "--", "--port", "3000", "--no-open"],
+      "runtimeArgs": [
+        "--prefix",
+        "studio",
+        "run",
+        "remotion",
+        "--",
+        "--port",
+        "3000",
+        "--no-open"
+      ],
       "port": 3000
     },
     {
       "name": "portfolio",
       "runtimeExecutable": "F:\\video-editor\\.venv\\Scripts\\python.exe",
-      "runtimeArgs": ["-m", "http.server", "8000", "--directory", "repos/hafiz-afaq-portfolio"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8000",
+        "--directory",
+        "repos/hafiz-afaq-portfolio"
+      ],
       "port": 8000
     },
     {
       "name": "salmankhan-site",
       "runtimeExecutable": "F:\\video-editor\\.venv\\Scripts\\python.exe",
-      "runtimeArgs": ["-m", "http.server", "8010", "--bind", "127.0.0.1", "--directory", "web/salmankhan-services/site"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8010",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "web/salmankhan-services/site"
+      ],
       "port": 8010
+    },
+    {
+      "name": "skyia-lighting",
+      "runtimeExecutable": "F:\\video-editor\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8020",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "work/skyia_lighting/serve"
+      ],
+      "port": 8020
+    },
+    {
+      "name": "orakser-site",
+      "runtimeExecutable": "F:\\video-editor\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8044",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "web/orakser-website-ionos/site"
+      ],
+      "port": 8044
     }
   ]
 }

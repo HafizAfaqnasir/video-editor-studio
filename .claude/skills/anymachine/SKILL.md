@@ -1,14 +1,9 @@
 ---
 name: anymachine
-description: AnyMachine (apekshik/anymachine) - a step-by-step pipeline for an agent to build working, rigged, animated machines and complex hard-surface objects (walkers, spiders, helicopters, lifeboats, laptops) in Blender from a concept painting, one Python build script per object. Use when the user wants a moving machine, mech, robot, vehicle or detailed hard-surface prop modelled in Blender, or names AnyMachine.
+description: AnyMachine pipeline for building and rigging working mechanical 3D models in Blender (walkers, robots, hinged props, soft goods) with every control a 0-1 parameter. Use when the user wants a mechanical model that moves, or names AnyMachine.
 ---
-
-# AnyMachine (local copy)
-
-Source: /home/user/app.txt/video-editor-studio/repos/web/apekshik_anymachine
-
-Read `PIPELINE.md` first: part 1 is machines that move (rig, hydraulics, animation), part 2 is complicated static objects.
-Worked examples, each with its build script, refs, renders and notes: `stilt/`, `spider/`, `quadruped/`, `laptop/`, `backpacks/`, `hardsurface/`, `rl/`.
-
-Blender here: `blender` (4.0, apt) - run headless with `blender --background --python <script>`; for the live MCP use Xvfb and the blender-linux MCP server.
-The person chooses the design and approves each stage, as PIPELINE.md says. Paid GPU rendering or image generation needs the user's OK first.
+# AnyMachine (runs from the clone)
+Clone: `F:\video-editor\repos\pdf-skills\apekshik_anymachine` (MIT). Read `PIPELINE.md` first, then the closest example folder (`stilt`, `quadruped`, `spider`, `hardsurface`, `backpacks`).
+- Large media (.glb, .blend, images, video) were left out of the checkout. Fetch one when needed: `git -C <clone> show HEAD:<path> > <file>`.
+- Blender: `F:\Blender\blender-5.3.0-windows-x64\blender.exe` (or the `blender-mcp` skill).
+- The reinforcement-learning parts (`rl/`) need a GPU; skip them on this laptop.

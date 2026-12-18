@@ -1,0 +1,113 @@
+{
+ "fps": 24,
+ "total": 755,
+ "segs": [
+  {
+   "id": "s1_beta",
+   "src": "V1_beta",
+   "in": 0.4,
+   "from": 0,
+   "frames": 82
+  },
+  {
+   "id": "s2_ammi",
+   "src": "V2_ammi",
+   "in": 3.0,
+   "from": 82,
+   "frames": 62
+  },
+  {
+   "id": "s3_abbu",
+   "src": "V3_abbu",
+   "in": 4.7,
+   "from": 144,
+   "frames": 65
+  },
+  {
+   "id": "s4_bhai",
+   "src": "V4_bhai",
+   "in": 3.05,
+   "from": 209,
+   "frames": 68
+  },
+  {
+   "id": "s5_choti",
+   "src": "V5_choti",
+   "in": 0.55,
+   "from": 277,
+   "frames": 59
+  },
+  {
+   "id": "c1",
+   "src": "V1_beta",
+   "in": 6.1,
+   "from": 336,
+   "frames": 6
+  },
+  {
+   "id": "c2",
+   "src": "V2_ammi",
+   "in": 5.9,
+   "from": 342,
+   "frames": 6
+  },
+  {
+   "id": "c3",
+   "src": "V3_abbu",
+   "in": 5.3,
+   "from": 348,
+   "frames": 6
+  },
+  {
+   "id": "c4",
+   "src": "V4_bhai",
+   "in": 4.1,
+   "from": 354,
+   "frames": 6
+  },
+  {
+   "id": "c5",
+   "src": "V5_choti",
+   "in": 4.7,
+   "from": 360,
+   "frames": 6
+  },
+  {
+   "id": "c6",
+   "src": "V1_beta",
+   "in": 7.55,
+   "from": 366,
+   "frames": 6
+  },
+  {
+   "id": "s6_dadi",
+   "src": "V6_dadi",
+   "in": 0.15,
+   "from": 372,
+   "frames": 42
+  },
+  {
+   "id": "s7_voice",
+   "src": "V7_dadi_vn",
+   "in": 0.2,
+   "from": 414,
+   "frames": 118
+  },
+  {
+   "id": "s8_family",
+   "src": "V8_family",
+   "in": 1.9,
+   "from": 532,
+   "frames": 84
+  }
+ ],
+ "mall": {
+  "from": 616,
+  "frames": 65,
+  "file": "ocean/flow/mall.mp4"
+ },
+ "end": {
+  "from": 681,
+  "frames": 74
+ }
+}

@@ -74,7 +74,7 @@ With approval, under the user's real identity, and within the user's budget:
 | Gift guide and holiday push | **public-relations**, **marketing-plan** |
 | Comparison pages against the previous model and rivals | **competitors** |
 | Post-purchase setup, accessories, and review request flow | **emails**, **onboarding** |
-| Product demo videos | **video** |
+| Product demo videos | **mkt-video** |
 
 ## Metrics to Ask About
 

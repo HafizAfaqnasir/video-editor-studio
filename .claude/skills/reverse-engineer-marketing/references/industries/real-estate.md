@@ -72,7 +72,7 @@ Load this pack when the target is a brokerage or agent team, a proptech company,
 | Seller valuation tool as a lead magnet | **free-tools**, **lead-magnets** |
 | Fast lead routing and follow-up sequences | **revops**, **emails**, **sms** |
 | Agent recruiting page and offer | **product-marketing**, **offers** |
-| Market update video series | **video**, **social** |
+| Market update video series | **mkt-video**, **social** |
 | Review program per agent | **referrals** |
 | Local schema on listing and office pages | **schema** |
 
